@@ -3,12 +3,4747 @@
   "system": "GMSOL",
   "realMoney": true,
   "risk": "high",
-  "capitalUsd": null,
-  "checkedAt": 1796798083849,
-  "status": "waiting",
-  "reason": "Mesin berhenti, menunggu restart",
-  "asOf": 1796786957733,
-  "haltNote": null,
+  "capitalUsd": 961.86,
+  "checkedAt": 1796798660483,
+  "status": "ok",
+  "asOf": 1796798595857,
+  "t0At": 1792677371712,
+  "spec": "gmsol-live-v3.2 r4.7.12",
+  "specDocStatus": "pending_audit",
+  "tuningLabel": "tuned_on_live_sample",
+  "tuningNote": "Ambang diturunkan dari snapshot pasar 22 Okt malam (r4.4.1: 0 dari 311 pool lolos) dan pool yang dipilih Meridian. Ini PENGECUALIAN atas aturan anti-retune, disetujui Master berdasarkan kebebasan desain dari Orel. Bukan hasil kalibrasi/OOS; edge belum terbukti.",
+  "tuningCashoodRequirement": "label tuned_on_live_sample WAJIB ditampilkan di Cashood (tab GMSOL) untuk semua posisi di bawah r4.5",
+  "equitySol": null,
+  "pnlSol": null,
+  "specStatus": "live_pinned",
+  "capitalUsdAtDeploy": 961.86,
+  "capitalLockedAt": "2026-10-22T13:56:11.712Z",
+  "capitalSolUsdAtLock": 104.41,
+  "capitalFreeSolAtLock": 9.512677,
+  "capitalReserveSol": 0.3,
+  "flowsDeclaredNetUsd": 0,
+  "preDeployHistory": [
+    {
+      "atWib": "2026-10-22 00:03:28 WIB",
+      "type": "withdrawal",
+      "symbol": null,
+      "sol": 2,
+      "units": null,
+      "depositUsd": null,
+      "returnedSol": null,
+      "returnedUsd": null,
+      "resultUsd": null,
+      "resultPct": null,
+      "by": "Orel",
+      "note": "penarikan Orel sebelum deploy r4; tidak memengaruhi modal r4",
+      "historyOnly": true,
+      "inPnl": false
+    },
+    {
+      "atWib": "2026-10-22 18:15-18:18 WIB",
+      "type": "pre_deploy_close",
+      "symbol": "PANGEA/SOL",
+      "sol": null,
+      "units": null,
+      "depositUsd": 881,
+      "returnedSol": 8.2686,
+      "returnedUsd": 863.4,
+      "resultUsd": -17.6,
+      "resultPct": -2,
+      "by": null,
+      "note": null,
+      "historyOnly": true,
+      "inPnl": false
+    },
+    {
+      "atWib": "2026-10-22 20:50 WIB (finalized)",
+      "type": "pre_deploy_swap",
+      "symbol": "NITA (token#7)",
+      "sol": null,
+      "units": 25427546.66,
+      "depositUsd": null,
+      "returnedSol": 0.02551,
+      "returnedUsd": 2.67,
+      "resultUsd": null,
+      "resultPct": null,
+      "by": null,
+      "note": "token lama >= $1 di gate lock, di-swap ke SOL atas izin Orel sebelum lock; sebelum deploy, BUKAN PnL GMSOL",
+      "historyOnly": true,
+      "inPnl": false
+    }
+  ],
+  "excludedTokens": {
+    "frozenAt": 1792677371712,
+    "valueUsd": 0,
+    "count": 17,
+    "note": "token lama saat lock, nilai $0; penjualan/kenaikan TIDAK masuk equity/PnL/rem; hanya lewat deposit manual setelah lock",
+    "items": [
+      {
+        "label": "damm_v2_position_permanent_lock",
+        "symbol": "NITA",
+        "kind": "damm_v2_position_permanent_lock",
+        "status": "permanent_lock",
+        "units": null,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#0",
+        "symbol": "Remus",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#1",
+        "symbol": "ARTNOC",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 20924810.315903,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#2",
+        "symbol": "GTA6",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.051100149,
+        "valueUsd": 0
+      },
+      {
+        "label": "damm_v2_position_nft",
+        "symbol": null,
+        "kind": "damm_v2_position_nft",
+        "status": "nft",
+        "units": 1,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#4",
+        "symbol": "ANSEMWIFE",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#5",
+        "symbol": "SOLANGELES",
+        "kind": "spl_token",
+        "status": "unsellable",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#6",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 2003,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#7",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unsellable",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#8",
+        "symbol": "looong",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.198582,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#9",
+        "symbol": "Slop",
+        "kind": "spl_token",
+        "status": "lt_1usd",
+        "units": 0.980853,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#10",
+        "symbol": "musk",
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#11",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unsellable",
+        "units": 0.000001,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#12",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unpriced",
+        "units": 0.434715,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#13",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unsellable",
+        "units": 3595.857898,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#14",
+        "symbol": "MET",
+        "kind": "spl_token",
+        "status": "lt_1usd",
+        "units": 0.000635,
+        "valueUsd": 0
+      },
+      {
+        "label": "token#15",
+        "symbol": null,
+        "kind": "spl_token",
+        "status": "unsellable",
+        "units": 74079939.196239,
+        "valueUsd": 0
+      }
+    ]
+  },
+  "execErrors": 35,
+  "screening": {
+    "scannedAt": 1792747359523,
+    "solPools": 557,
+    "inactive1h": 59,
+    "checked": 498,
+    "passed": 0,
+    "topReasons": [
+      {
+        "reason": "pool.volume",
+        "pools": 428
+      },
+      {
+        "reason": "pool.fee_active_tvl_ratio",
+        "pools": 400
+      },
+      {
+        "reason": "pool.unique_traders",
+        "pools": 370
+      },
+      {
+        "reason": "pool.tvl",
+        "pools": 319
+      },
+      {
+        "reason": "base.organic_score",
+        "pools": 286
+      },
+      {
+        "reason": "base.market_cap",
+        "pools": 177
+      }
+    ],
+    "closest": [
+      {
+        "symbol": "McRib-SOL",
+        "binStep": 100,
+        "reasons": [
+          "derived.age_h=13.987 !>=24"
+        ]
+      },
+      {
+        "symbol": "McRib-SOL",
+        "binStep": 125,
+        "reasons": [
+          "derived.age_h=13.987 !>=24"
+        ]
+      },
+      {
+        "symbol": "SI-SOL",
+        "binStep": 30,
+        "reasons": [
+          "pool.fee_active_tvl_ratio=0.0453 !>=0.1"
+        ]
+      },
+      {
+        "symbol": "PEPE-SOL",
+        "binStep": 20,
+        "reasons": [
+          "base.organic_score=69.3258 !>=70"
+        ]
+      },
+      {
+        "symbol": "SOUVENIR-SOL",
+        "binStep": 200,
+        "reasons": [
+          "base.organic_score=56.6775 !>=70"
+        ]
+      }
+    ]
+  },
+  "equityStatus": "partial",
+  "sizing": {
+    "sizeUsd": null,
+    "maxOpen": 8,
+    "maxOpenCap": 8
+  },
+  "brakes": {
+    "dailyPct": 25,
+    "totalFloorUsd": 480.93,
+    "dailyBlocked": false,
+    "dailyBlockedUntil": null,
+    "dayChangePct": -0.019,
+    "dayStartLedgerUsd": null,
+    "dayFloorUsd": 686.6,
+    "gateUnknownBlock": false,
+    "halted": false
+  },
+  "equityUsd": 915.29,
+  "pnlUsd": -46.57,
+  "pnlPct": -4.842,
+  "realizedUsd": -34.81,
+  "unrealizedUsd": 0,
+  "openSeats": [],
+  "closes": [
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793191639595,
+      "closedAt": 1793191822874,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793188975456,
+      "closedAt": 1793191819939,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0.248,
+      "troughPct": -0.309,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793188188672,
+      "closedAt": 1793191817162,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.131,
+      "troughPct": -0.181,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "INVERSE-SOL",
+      "openedAt": 1793185061302,
+      "closedAt": 1793191813809,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 1.24,
+      "troughPct": -0.817,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "Frongus-SOL",
+      "openedAt": 1793184768408,
+      "closedAt": 1793191810348,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.434,
+      "troughPct": -3.933,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793188113660,
+      "closedAt": 1793190981050,
+      "netUsd": 8.3,
+      "netPct": 8.748,
+      "reason": "fee_pace 0.032%/30m < 0.05%",
+      "basisUsd": 94.83,
+      "feesUsd": null,
+      "peakPct": -0.475,
+      "troughPct": -1.097,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793188686802,
+      "closedAt": 1793190650498,
+      "netUsd": -15.55,
+      "netPct": -14.907,
+      "reason": "emergency m5 -23.59% s/b 113/14",
+      "basisUsd": 104.3,
+      "feesUsd": null,
+      "peakPct": 0.003,
+      "troughPct": -9.948,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793188013029,
+      "closedAt": 1793188032141,
+      "netUsd": -0.07,
+      "netPct": -0.072,
+      "reason": "open_partial_close",
+      "basisUsd": 94.31,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": "Ditutup mesin: open_partial_close.",
+      "entryNote": null
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793188013005,
+      "closedAt": 1793188013005,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "v1_orphan_coin9: openV1_partial_wallet_remainder",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "MOGZ-SOL",
+      "openedAt": 1793187912052,
+      "closedAt": 1793187931663,
+      "netUsd": 0,
+      "netPct": -0.101,
+      "reason": "open_partial_close",
+      "basisUsd": 4.83,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": "Ditutup mesin: open_partial_close.",
+      "entryNote": null
+    },
+    {
+      "symbol": "MOGZ-SOL",
+      "openedAt": 1793187912003,
+      "closedAt": 1793187912003,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "v1_orphan_coin9: openV1_partial_wallet_remainder",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793184893233,
+      "closedAt": 1793187829458,
+      "netUsd": -0.38,
+      "netPct": -0.128,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 293.02,
+      "feesUsd": null,
+      "peakPct": -0.052,
+      "troughPct": -0.053,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793184828245,
+      "closedAt": 1793187732370,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "fee_pace 0.006%/30m < 0.05%",
+      "basisUsd": 104.31,
+      "feesUsd": null,
+      "peakPct": 0.011,
+      "troughPct": 0,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "EXFIL-SOL",
+      "openedAt": 1793115152864,
+      "closedAt": 1793184686015,
+      "netUsd": 7.15,
+      "netPct": 2.441,
+      "reason": "max_hold 6h",
+      "basisUsd": 292.93,
+      "feesUsd": null,
+      "peakPct": 0.261,
+      "troughPct": -0.053,
+      "closeNote": "Batas waktu tahan maksimum 6 jam tercapai.",
+      "entryNote": "EXFIL-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "XD-SOL",
+      "openedAt": 1793101408376,
+      "closedAt": 1793184632521,
+      "netUsd": -59.84,
+      "netPct": -20.432,
+      "reason": "stop_loss value -21.07% <= -12%",
+      "basisUsd": 292.89,
+      "feesUsd": null,
+      "peakPct": 6.934,
+      "troughPct": -21.075,
+      "closeNote": "Stop loss --12% PnL SOL posisi tersentuh (r4.7.1).",
+      "entryNote": "XD-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793113262212,
+      "closedAt": 1793116059666,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "fee_pace 0.031%/30m < 0.05%",
+      "basisUsd": 104.37,
+      "feesUsd": 0.03,
+      "peakPct": -0.137,
+      "troughPct": -0.175,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793104644288,
+      "closedAt": 1793115677329,
+      "netUsd": -2.29,
+      "netPct": -2.19,
+      "reason": "checkpoint_3h pnl -1.97% < 1%",
+      "basisUsd": 104.36,
+      "feesUsd": 3.91,
+      "peakPct": 0.635,
+      "troughPct": -2.405,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793109396761,
+      "closedAt": 1793112285485,
+      "netUsd": 0.62,
+      "netPct": 0.591,
+      "reason": "fee_pace 0.046%/30m < 0.05%",
+      "basisUsd": 104.19,
+      "feesUsd": 0.14,
+      "peakPct": 0.025,
+      "troughPct": -0.054,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793107151082,
+      "closedAt": 1793108701765,
+      "netUsd": -0.09,
+      "netPct": -0.03,
+      "reason": "oor_above 16m",
+      "basisUsd": 292.91,
+      "feesUsd": 0,
+      "peakPct": -0.051,
+      "troughPct": -0.051,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793104598171,
+      "closedAt": 1793108287715,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "fee_pace 0.044%/30m < 0.05%",
+      "basisUsd": 104.2,
+      "feesUsd": 0.09,
+      "peakPct": 0.018,
+      "troughPct": -0.027,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793097250936,
+      "closedAt": 1793104225432,
+      "netUsd": 7.25,
+      "netPct": 6.95,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.32,
+      "feesUsd": 6.56,
+      "peakPct": 6.144,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793097583516,
+      "closedAt": 1793101038245,
+      "netUsd": 1.37,
+      "netPct": 0.466,
+      "reason": "fee_pace 0.037%/30m < 0.05%",
+      "basisUsd": 292.87,
+      "feesUsd": 0.45,
+      "peakPct": 0.099,
+      "troughPct": -0.059,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "XD-SOL",
+      "openedAt": 1793092519583,
+      "closedAt": 1793100074001,
+      "netUsd": 2.77,
+      "netPct": 0.944,
+      "reason": "fee_pace 0.028%/30m < 0.05%",
+      "basisUsd": 292.88,
+      "feesUsd": 1.95,
+      "peakPct": 0.622,
+      "troughPct": -0.052,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "XD-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793095409858,
+      "closedAt": 1793098358968,
+      "netUsd": 0.51,
+      "netPct": 0.489,
+      "reason": "fee_pace 0.028%/30m < 0.05%",
+      "basisUsd": 104.33,
+      "feesUsd": 0.03,
+      "peakPct": -0.11,
+      "troughPct": -0.143,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793096007993,
+      "closedAt": 1793097421696,
+      "netUsd": 1.04,
+      "netPct": 0.355,
+      "reason": "oor_above 18m",
+      "basisUsd": 292.85,
+      "feesUsd": 0,
+      "peakPct": -0.051,
+      "troughPct": -0.051,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793092820671,
+      "closedAt": 1793096258405,
+      "netUsd": -0.03,
+      "netPct": -0.029,
+      "reason": "emergency m5 -12.56% s/b 8/0",
+      "basisUsd": 104.33,
+      "feesUsd": 0.48,
+      "peakPct": 0.32,
+      "troughPct": -0.215,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793094778141,
+      "closedAt": 1793095943882,
+      "netUsd": 0.06,
+      "netPct": 0.06,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.32,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.145,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793094409276,
+      "closedAt": 1793095907955,
+      "netUsd": 0.1,
+      "netPct": 0.098,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.32,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793090248153,
+      "closedAt": 1793093071867,
+      "netUsd": 0.02,
+      "netPct": 0.023,
+      "reason": "fee_pace 0.015%/30m < 0.05%",
+      "basisUsd": 104.33,
+      "feesUsd": null,
+      "peakPct": -0.122,
+      "troughPct": -0.146,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793090286070,
+      "closedAt": 1793092155593,
+      "netUsd": 0.17,
+      "netPct": 0.167,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.32,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DOPE-SOL",
+      "openedAt": 1793090552932,
+      "closedAt": 1793091784576,
+      "netUsd": 0.07,
+      "netPct": 0.07,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.32,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.145,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "DOPE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793090623417,
+      "closedAt": 1793091755669,
+      "netUsd": 0.07,
+      "netPct": 0.069,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.32,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793089564933,
+      "closedAt": 1793090885615,
+      "netUsd": -0.67,
+      "netPct": -0.23,
+      "reason": "oor_above 19m",
+      "basisUsd": 292.88,
+      "feesUsd": null,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793087576557,
+      "closedAt": 1793089854951,
+      "netUsd": -0.38,
+      "netPct": -0.36,
+      "reason": "oor_above 19m",
+      "basisUsd": 104.35,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.144,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793086936156,
+      "closedAt": 1793089183133,
+      "netUsd": 0.43,
+      "netPct": 0.415,
+      "reason": "emergency m5 -12.29% s/b 3/1",
+      "basisUsd": 104.32,
+      "feesUsd": null,
+      "peakPct": -0.033,
+      "troughPct": -0.136,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793087922019,
+      "closedAt": 1793089145192,
+      "netUsd": -0.14,
+      "netPct": -0.136,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.34,
+      "feesUsd": 0,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOTBOT-SOL",
+      "openedAt": 1793085042571,
+      "closedAt": 1793087886087,
+      "netUsd": 1.52,
+      "netPct": 0.518,
+      "reason": "fee_pace 0.004%/30m < 0.05%",
+      "basisUsd": 292.87,
+      "feesUsd": 0.01,
+      "peakPct": -0.049,
+      "troughPct": -0.053,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOTBOT-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793083791645,
+      "closedAt": 1793086779758,
+      "netUsd": -0.32,
+      "netPct": -0.165,
+      "reason": "fee_pace 0.029%/30m < 0.05%",
+      "basisUsd": 192.9,
+      "feesUsd": 0.05,
+      "peakPct": -0.072,
+      "troughPct": -0.079,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793083129961,
+      "closedAt": 1793085984248,
+      "netUsd": -0.27,
+      "netPct": -0.092,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 292.88,
+      "feesUsd": 0.01,
+      "peakPct": -0.051,
+      "troughPct": -0.051,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793083753981,
+      "closedAt": 1793084979573,
+      "netUsd": -1.09,
+      "netPct": -0.371,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.88,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793082795562,
+      "closedAt": 1793084031285,
+      "netUsd": -0.15,
+      "netPct": -0.148,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.33,
+      "feesUsd": 0,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Pokémon-SOL",
+      "openedAt": 1793080850985,
+      "closedAt": 1793083681219,
+      "netUsd": -0.42,
+      "netPct": -0.402,
+      "reason": "fee_pace 0.017%/30m < 0.05%",
+      "basisUsd": 104.34,
+      "feesUsd": 0.03,
+      "peakPct": -0.121,
+      "troughPct": -0.146,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "Pokémon-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793067794536,
+      "closedAt": 1793082757780,
+      "netUsd": 2.2,
+      "netPct": 2.111,
+      "reason": "yield_decay fee/aTVL 1h 0.13834553096888294% < 0.2% (2 cek)",
+      "basisUsd": 104.36,
+      "feesUsd": 3.85,
+      "peakPct": 3.273,
+      "troughPct": -0.443,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793081181095,
+      "closedAt": 1793082691742,
+      "netUsd": -0.9,
+      "netPct": -0.308,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.89,
+      "feesUsd": 0.04,
+      "peakPct": -0.039,
+      "troughPct": -0.044,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793079548166,
+      "closedAt": 1793082376842,
+      "netUsd": -0.46,
+      "netPct": -0.155,
+      "reason": "fee_pace 0.020%/30m < 0.05%",
+      "basisUsd": 292.89,
+      "feesUsd": 0.07,
+      "peakPct": -0.037,
+      "troughPct": -0.056,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793077944477,
+      "closedAt": 1793080780677,
+      "netUsd": 1.02,
+      "netPct": 0.973,
+      "reason": "emergency m5 -15.36% s/b 22/0",
+      "basisUsd": 104.34,
+      "feesUsd": 1.27,
+      "peakPct": 0.915,
+      "troughPct": -0.361,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793078236631,
+      "closedAt": 1793079456681,
+      "netUsd": -0.79,
+      "netPct": -0.269,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.89,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793076313964,
+      "closedAt": 1793079154907,
+      "netUsd": 0.08,
+      "netPct": 0.078,
+      "reason": "fee_pace 0.002%/30m < 0.05%",
+      "basisUsd": 104.33,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.144,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "baton-SOL",
+      "openedAt": 1793077312418,
+      "closedAt": 1793078814666,
+      "netUsd": 0,
+      "netPct": 0.001,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.34,
+      "feesUsd": null,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "baton-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793075064644,
+      "closedAt": 1793077866792,
+      "netUsd": 0.14,
+      "netPct": 0.13,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 104.34,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.144,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793074390653,
+      "closedAt": 1793077217586,
+      "netUsd": -0.09,
+      "netPct": -0.033,
+      "reason": "fee_pace 0.004%/30m < 0.05%",
+      "basisUsd": 281.46,
+      "feesUsd": 0.02,
+      "peakPct": -0.045,
+      "troughPct": -0.054,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ELON2028-SOL",
+      "openedAt": 1793075388556,
+      "closedAt": 1793076799323,
+      "netUsd": -0.48,
+      "netPct": -0.162,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.89,
+      "feesUsd": 0.13,
+      "peakPct": -0.009,
+      "troughPct": -0.055,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ELON2028-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793072419175,
+      "closedAt": 1793075342841,
+      "netUsd": -0.25,
+      "netPct": -0.238,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": -0.143,
+      "troughPct": -0.144,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793073394532,
+      "closedAt": 1793075309048,
+      "netUsd": -0.15,
+      "netPct": -0.05,
+      "reason": "oor_above 18m",
+      "basisUsd": 292.89,
+      "feesUsd": 0,
+      "peakPct": -0.05,
+      "troughPct": -0.051,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793071999327,
+      "closedAt": 1793074904607,
+      "netUsd": -0.2,
+      "netPct": -0.193,
+      "reason": "fee_pace 0.008%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": -0.14,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793072370323,
+      "closedAt": 1793073657780,
+      "netUsd": -0.19,
+      "netPct": -0.179,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.35,
+      "feesUsd": 0,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793071696857,
+      "closedAt": 1793073312585,
+      "netUsd": 0.11,
+      "netPct": 0.104,
+      "reason": "oor_above 19m",
+      "basisUsd": 104.33,
+      "feesUsd": null,
+      "peakPct": -0.143,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793068130457,
+      "closedAt": 1793072958342,
+      "netUsd": 0.11,
+      "netPct": 0.037,
+      "reason": "fee_pace 0.037%/30m < 0.05%",
+      "basisUsd": 292.75,
+      "feesUsd": null,
+      "peakPct": 0.208,
+      "troughPct": -0.087,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DOPE-SOL",
+      "openedAt": 1793069442285,
+      "closedAt": 1793072279008,
+      "netUsd": -0.09,
+      "netPct": -0.089,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": 0,
+      "peakPct": -0.146,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "DOPE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793063025204,
+      "closedAt": 1793070682237,
+      "netUsd": -0.5,
+      "netPct": -0.478,
+      "reason": "yield_decay fee/aTVL 1h 0.03248590622943116% < 0.2% (2 cek)",
+      "basisUsd": 104.37,
+      "feesUsd": 0.81,
+      "peakPct": 0.436,
+      "troughPct": -0.493,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793067180528,
+      "closedAt": 1793069998048,
+      "netUsd": -0.09,
+      "netPct": -0.085,
+      "reason": "fee_pace 0.003%/30m < 0.05%",
+      "basisUsd": 104.21,
+      "feesUsd": 0,
+      "peakPct": 0.002,
+      "troughPct": -0.001,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793068743287,
+      "closedAt": 1793069939635,
+      "netUsd": -0.02,
+      "netPct": -0.024,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.35,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.143,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793065632574,
+      "closedAt": 1793068560194,
+      "netUsd": -0.61,
+      "netPct": -0.314,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 192.92,
+      "feesUsd": 0,
+      "peakPct": -0.078,
+      "troughPct": -0.078,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793065067295,
+      "closedAt": 1793066825044,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "oor_above 17m",
+      "basisUsd": 192.93,
+      "feesUsd": 0.01,
+      "peakPct": -0.072,
+      "troughPct": -0.08,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793065024529,
+      "closedAt": 1793066759102,
+      "netUsd": 0.06,
+      "netPct": 0.055,
+      "reason": "emergency m5 -15.07% s/b 3/0",
+      "basisUsd": 104.36,
+      "feesUsd": 0.37,
+      "peakPct": 0.073,
+      "troughPct": -0.178,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "VEIL-SOL",
+      "openedAt": 1793062746224,
+      "closedAt": 1793065792120,
+      "netUsd": 0.03,
+      "netPct": 0.01,
+      "reason": "fee_pace 0.019%/30m < 0.05%",
+      "basisUsd": 292.92,
+      "feesUsd": null,
+      "peakPct": -0.018,
+      "troughPct": -0.06,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "VEIL-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793063753223,
+      "closedAt": 1793065409588,
+      "netUsd": -0.21,
+      "netPct": -0.109,
+      "reason": "oor_above 22m",
+      "basisUsd": 192.92,
+      "feesUsd": 0,
+      "peakPct": -0.078,
+      "troughPct": -0.078,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Nothing-SOL",
+      "openedAt": 1793063680050,
+      "closedAt": 1793064967397,
+      "netUsd": -0.33,
+      "netPct": -0.32,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.37,
+      "feesUsd": null,
+      "peakPct": -0.147,
+      "troughPct": -0.147,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "Nothing-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DacityCoin-SOL",
+      "openedAt": 1793055971792,
+      "closedAt": 1793064925502,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "yield_decay fee/aTVL 1h 0.17491595059306017% < 0.2% (2 cek)",
+      "basisUsd": 192.9,
+      "feesUsd": null,
+      "peakPct": 1.158,
+      "troughPct": -1.421,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "DacityCoin-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793061403079,
+      "closedAt": 1793063636049,
+      "netUsd": 0.09,
+      "netPct": 0.031,
+      "reason": "emergency m5 -13.75% s/b 11/0",
+      "basisUsd": 292.92,
+      "feesUsd": 0.43,
+      "peakPct": 0.009,
+      "troughPct": -0.052,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CLAUDIA-SOL",
+      "openedAt": 1793059843658,
+      "closedAt": 1793062693185,
+      "netUsd": -0.05,
+      "netPct": -0.045,
+      "reason": "fee_pace 0.018%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": null,
+      "peakPct": -0.129,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CLAUDIA-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793060780672,
+      "closedAt": 1793062523689,
+      "netUsd": -0.01,
+      "netPct": -0.012,
+      "reason": "oor_above 19m",
+      "basisUsd": 104.37,
+      "feesUsd": 0,
+      "peakPct": -0.147,
+      "troughPct": -0.147,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793059800979,
+      "closedAt": 1793061016167,
+      "netUsd": -0.08,
+      "netPct": -0.075,
+      "reason": "emergency m5 -13.39% s/b 9/0",
+      "basisUsd": 104.38,
+      "feesUsd": 0,
+      "peakPct": -0.147,
+      "troughPct": -0.148,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793058108620,
+      "closedAt": 1793060369880,
+      "netUsd": 0.55,
+      "netPct": 0.189,
+      "reason": "oor_above 19m",
+      "basisUsd": 292.77,
+      "feesUsd": 0,
+      "peakPct": 0,
+      "troughPct": -0.001,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793056820264,
+      "closedAt": 1793059712610,
+      "netUsd": 0.6,
+      "netPct": 0.579,
+      "reason": "fee_pace 0.029%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": -0.087,
+      "troughPct": -0.206,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793056768672,
+      "closedAt": 1793059672013,
+      "netUsd": 0.57,
+      "netPct": 0.55,
+      "reason": "fee_pace 0.005%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": 0.01,
+      "peakPct": -0.136,
+      "troughPct": -0.146,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793053025726,
+      "closedAt": 1793058014464,
+      "netUsd": 0.52,
+      "netPct": 0.179,
+      "reason": "fee_pace 0.008%/30m < 0.05%",
+      "basisUsd": 292.9,
+      "feesUsd": 1.12,
+      "peakPct": 0.125,
+      "troughPct": -0.814,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793053689489,
+      "closedAt": 1793056513361,
+      "netUsd": -0.27,
+      "netPct": -0.255,
+      "reason": "fee_pace 0.003%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": -0.137,
+      "troughPct": -0.143,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOTBOT-SOL",
+      "openedAt": 1793055307171,
+      "closedAt": 1793056480270,
+      "netUsd": -0.66,
+      "netPct": -0.224,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.9,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "HOTBOT-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793054657755,
+      "closedAt": 1793055849475,
+      "netUsd": 0.01,
+      "netPct": 0.005,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.35,
+      "feesUsd": 0,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793052368743,
+      "closedAt": 1793055245111,
+      "netUsd": -0.29,
+      "netPct": -0.276,
+      "reason": "fee_pace 0.013%/30m < 0.05%",
+      "basisUsd": 104.36,
+      "feesUsd": 0.05,
+      "peakPct": -0.104,
+      "troughPct": -0.166,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DacityCoin-SOL",
+      "openedAt": 1793052036988,
+      "closedAt": 1793054929148,
+      "netUsd": -0.57,
+      "netPct": -0.294,
+      "reason": "fee_pace 0.004%/30m < 0.05%",
+      "basisUsd": 192.93,
+      "feesUsd": 0.03,
+      "peakPct": -0.066,
+      "troughPct": -0.079,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "DacityCoin-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1793051364388,
+      "closedAt": 1793054285832,
+      "netUsd": -0.63,
+      "netPct": -0.608,
+      "reason": "fee_pace 0.004%/30m < 0.05%",
+      "basisUsd": 104.36,
+      "feesUsd": 0.01,
+      "peakPct": -0.135,
+      "troughPct": -0.145,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793049340768,
+      "closedAt": 1793053294105,
+      "netUsd": 0.73,
+      "netPct": 0.698,
+      "reason": "fee_pace 0.046%/30m < 0.05%",
+      "basisUsd": 104.34,
+      "feesUsd": 0.56,
+      "peakPct": 0.39,
+      "troughPct": -0.333,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "VEIL-SOL",
+      "openedAt": 1793049709282,
+      "closedAt": 1793052641540,
+      "netUsd": 0.77,
+      "netPct": 0.262,
+      "reason": "fee_pace 0.006%/30m < 0.05%",
+      "basisUsd": 292.9,
+      "feesUsd": null,
+      "peakPct": -0.049,
+      "troughPct": -0.055,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "VEIL-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793049391429,
+      "closedAt": 1793052299520,
+      "netUsd": 0.57,
+      "netPct": 0.298,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 192.89,
+      "feesUsd": null,
+      "peakPct": -0.079,
+      "troughPct": -0.079,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793050334366,
+      "closedAt": 1793051794744,
+      "netUsd": 0.41,
+      "netPct": 0.215,
+      "reason": "oor_above 18m",
+      "basisUsd": 192.93,
+      "feesUsd": 0.02,
+      "peakPct": -0.069,
+      "troughPct": -0.073,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793048439707,
+      "closedAt": 1793051290332,
+      "netUsd": 0.45,
+      "netPct": 0.43,
+      "reason": "fee_pace 0.005%/30m < 0.05%",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": -0.099,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793047417009,
+      "closedAt": 1793050220724,
+      "netUsd": 0.76,
+      "netPct": 0.391,
+      "reason": "fee_pace 0.028%/30m < 0.05%",
+      "basisUsd": 192.91,
+      "feesUsd": 0.24,
+      "peakPct": 0.046,
+      "troughPct": -0.108,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOTBOT-SOL",
+      "openedAt": 1793048387558,
+      "closedAt": 1793049653123,
+      "netUsd": -0.09,
+      "netPct": -0.029,
+      "reason": "oor_above 18m",
+      "basisUsd": 292.9,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "HOTBOT-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793047079742,
+      "closedAt": 1793049232667,
+      "netUsd": -0.28,
+      "netPct": -0.096,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.9,
+      "feesUsd": 0.01,
+      "peakPct": -0.05,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793047121906,
+      "closedAt": 1793048309699,
+      "netUsd": -0.14,
+      "netPct": -0.049,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.9,
+      "feesUsd": null,
+      "peakPct": -0.051,
+      "troughPct": -0.051,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793045803119,
+      "closedAt": 1793048282019,
+      "netUsd": 0.01,
+      "netPct": 0.005,
+      "reason": "emergency m5 -99.94% s/b 7/0",
+      "basisUsd": 104.35,
+      "feesUsd": 0.14,
+      "peakPct": -0.014,
+      "troughPct": -0.149,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793042288461,
+      "closedAt": 1793047004261,
+      "netUsd": -0.23,
+      "netPct": -0.22,
+      "reason": "fee_pace 0.043%/30m < 0.05%",
+      "basisUsd": 104.37,
+      "feesUsd": null,
+      "peakPct": 0.139,
+      "troughPct": -0.27,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793043322549,
+      "closedAt": 1793046292273,
+      "netUsd": -0.41,
+      "netPct": -0.141,
+      "reason": "fee_pace 0.015%/30m < 0.05%",
+      "basisUsd": 292.91,
+      "feesUsd": 0.08,
+      "peakPct": -0.023,
+      "troughPct": -0.052,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793039029597,
+      "closedAt": 1793044818090,
+      "netUsd": 1.54,
+      "netPct": 1.472,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.39,
+      "feesUsd": 2.33,
+      "peakPct": 2.097,
+      "troughPct": -1.044,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Macca-SOL",
+      "openedAt": 1793040367716,
+      "closedAt": 1793043223348,
+      "netUsd": -0.03,
+      "netPct": -0.026,
+      "reason": "fee_pace 0.015%/30m < 0.05%",
+      "basisUsd": 104.37,
+      "feesUsd": null,
+      "peakPct": -0.133,
+      "troughPct": -0.15,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "Macca-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1793041624606,
+      "closedAt": 1793043183750,
+      "netUsd": 0.37,
+      "netPct": 0.132,
+      "reason": "oor_above 17m",
+      "basisUsd": 281.48,
+      "feesUsd": 0,
+      "peakPct": -0.054,
+      "troughPct": -0.055,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793039102863,
+      "closedAt": 1793041960670,
+      "netUsd": -0.73,
+      "netPct": -0.702,
+      "reason": "fee_pace 0.002%/30m < 0.05%",
+      "basisUsd": 104.39,
+      "feesUsd": 0,
+      "peakPct": -0.145,
+      "troughPct": -0.148,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DacityCoin-SOL",
+      "openedAt": 1793030786343,
+      "closedAt": 1793041898445,
+      "netUsd": -2.59,
+      "netPct": -0.885,
+      "reason": "checkpoint_3h pnl 0.30% < 1%",
+      "basisUsd": 292.96,
+      "feesUsd": 2.68,
+      "peakPct": 0.495,
+      "troughPct": -0.14,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "DacityCoin-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793036711688,
+      "closedAt": 1793040222190,
+      "netUsd": 10.22,
+      "netPct": 3.487,
+      "reason": "trailing peak 5.29 now 3.77",
+      "basisUsd": 292.94,
+      "feesUsd": 18.74,
+      "peakPct": 5.29,
+      "troughPct": -0.555,
+      "closeNote": "Trailing stop: turun 1,5 poin dari puncak setelah aktif di +4%.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ヤギ-SOL",
+      "openedAt": 1793038345472,
+      "closedAt": 1793038952795,
+      "netUsd": -4.66,
+      "netPct": -1.591,
+      "reason": "emergency m5 -25.82% s/b 14/4",
+      "basisUsd": 292.94,
+      "feesUsd": 2.76,
+      "peakPct": -0.051,
+      "troughPct": -1.698,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "ヤギ-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "ヤギ-SOL",
+      "openedAt": 1793036751983,
+      "closedAt": 1793037926688,
+      "netUsd": -0.03,
+      "netPct": -0.015,
+      "reason": "oor_above 16m",
+      "basisUsd": 192.97,
+      "feesUsd": 0,
+      "peakPct": -0.08,
+      "troughPct": -0.08,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "ヤギ-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793033811386,
+      "closedAt": 1793037136088,
+      "netUsd": 0.27,
+      "netPct": 0.259,
+      "reason": "fee_pace 0.045%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": 0.09,
+      "peakPct": -0.066,
+      "troughPct": -0.151,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793033844411,
+      "closedAt": 1793036667925,
+      "netUsd": 0.12,
+      "netPct": 0.117,
+      "reason": "fee_pace 0.039%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": 0.04,
+      "peakPct": -0.141,
+      "troughPct": -0.171,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793033577181,
+      "closedAt": 1793036511052,
+      "netUsd": 1.05,
+      "netPct": 0.358,
+      "reason": "fee_pace 0.021%/30m < 0.05%",
+      "basisUsd": 292.93,
+      "feesUsd": 0.09,
+      "peakPct": -0.02,
+      "troughPct": -0.047,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1793032160766,
+      "closedAt": 1793033504005,
+      "netUsd": -0.9,
+      "netPct": -0.306,
+      "reason": "oor_above 20m",
+      "basisUsd": 292.79,
+      "feesUsd": 0,
+      "peakPct": 0,
+      "troughPct": 0,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LMAO!-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793029932264,
+      "closedAt": 1793032802274,
+      "netUsd": -1.15,
+      "netPct": -1.103,
+      "reason": "fee_pace 0.019%/30m < 0.05%",
+      "basisUsd": 104.43,
+      "feesUsd": null,
+      "peakPct": -0.143,
+      "troughPct": -0.177,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793029862477,
+      "closedAt": 1793032442825,
+      "netUsd": -0.74,
+      "netPct": -0.707,
+      "reason": "oor_above 20m",
+      "basisUsd": 104.43,
+      "feesUsd": null,
+      "peakPct": -0.143,
+      "troughPct": -0.147,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793031763045,
+      "closedAt": 1793032067661,
+      "netUsd": 0.01,
+      "netPct": 0.007,
+      "reason": "emergency m5 -99.95% s/b 6/0",
+      "basisUsd": 104.41,
+      "feesUsd": null,
+      "peakPct": -0.146,
+      "troughPct": -0.146,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793029829074,
+      "closedAt": 1793031696118,
+      "netUsd": -0.52,
+      "netPct": -0.495,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.43,
+      "feesUsd": null,
+      "peakPct": -0.149,
+      "troughPct": -0.149,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DacityCoin-SOL",
+      "openedAt": 1793028551215,
+      "closedAt": 1793030458898,
+      "netUsd": -0.52,
+      "netPct": -0.179,
+      "reason": "oor_above 16m",
+      "basisUsd": 292.83,
+      "feesUsd": 0,
+      "peakPct": 0.001,
+      "troughPct": 0,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "DacityCoin-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PUMPCADE-SOL",
+      "openedAt": 1793026297381,
+      "closedAt": 1793029131055,
+      "netUsd": 1.25,
+      "netPct": 0.427,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 292.96,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "PUMPCADE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793027818835,
+      "closedAt": 1793028450205,
+      "netUsd": 0.02,
+      "netPct": 0.015,
+      "reason": "emergency m5 -99.91% s/b 15/2",
+      "basisUsd": 104.43,
+      "feesUsd": null,
+      "peakPct": -0.146,
+      "troughPct": -1.49,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "swordcat-SOL",
+      "openedAt": 1793025568854,
+      "closedAt": 1793028402370,
+      "netUsd": 1.85,
+      "netPct": 0.631,
+      "reason": "fee_pace 0.015%/30m < 0.05%",
+      "basisUsd": 292.96,
+      "feesUsd": null,
+      "peakPct": -0.051,
+      "troughPct": -0.062,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "swordcat-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CLAUDIA-SOL",
+      "openedAt": 1793023340010,
+      "closedAt": 1793026232558,
+      "netUsd": 0.97,
+      "netPct": 0.928,
+      "reason": "fee_pace 0.046%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": null,
+      "peakPct": -0.074,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CLAUDIA-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793024906976,
+      "closedAt": 1793026154250,
+      "netUsd": 0.4,
+      "netPct": 0.382,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.39,
+      "feesUsd": null,
+      "peakPct": -0.148,
+      "troughPct": -0.148,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PUMPCADE-SOL",
+      "openedAt": 1793023041092,
+      "closedAt": 1793025190104,
+      "netUsd": 1.17,
+      "netPct": 0.398,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.92,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PUMPCADE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "VEIL-SOL",
+      "openedAt": 1793021455628,
+      "closedAt": 1793024447122,
+      "netUsd": 0.5,
+      "netPct": 0.17,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 292.94,
+      "feesUsd": 0.01,
+      "peakPct": -0.051,
+      "troughPct": -0.054,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "VEIL-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793011986188,
+      "closedAt": 1793023760395,
+      "netUsd": 4.1,
+      "netPct": 3.927,
+      "reason": "emergency m5 -99.9% s/b 36/8",
+      "basisUsd": 104.41,
+      "feesUsd": 4.76,
+      "peakPct": 4.435,
+      "troughPct": -0.252,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793018753125,
+      "closedAt": 1793023221004,
+      "netUsd": -0.67,
+      "netPct": -0.643,
+      "reason": "fee_pace 0.044%/30m < 0.05%",
+      "basisUsd": 104.41,
+      "feesUsd": null,
+      "peakPct": 0.031,
+      "troughPct": -0.194,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "SPILL-SOL",
+      "openedAt": 1793021408169,
+      "closedAt": 1793022619852,
+      "netUsd": 7.88,
+      "netPct": 2.69,
+      "reason": "emergency m5 -27.63% s/b 19/0",
+      "basisUsd": 292.94,
+      "feesUsd": 7.87,
+      "peakPct": 2.689,
+      "troughPct": 0.119,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "SPILL-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1793019541061,
+      "closedAt": 1793021231311,
+      "netUsd": -1.11,
+      "netPct": -0.379,
+      "reason": "oor_above 18m",
+      "basisUsd": 292.96,
+      "feesUsd": 0,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1793016570450,
+      "closedAt": 1793019416393,
+      "netUsd": 0.18,
+      "netPct": 0.175,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 104.26,
+      "feesUsd": 0,
+      "peakPct": 0,
+      "troughPct": -0.001,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "GTA6-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DOPE-SOL",
+      "openedAt": 1793016209023,
+      "closedAt": 1793019070808,
+      "netUsd": 0.14,
+      "netPct": 0.136,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 104.25,
+      "feesUsd": null,
+      "peakPct": -0.002,
+      "troughPct": -0.002,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "DOPE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793007172053,
+      "closedAt": 1793018108395,
+      "netUsd": 0.96,
+      "netPct": null,
+      "reason": "checkpoint_3h pnl 0.82% < 1%",
+      "basisUsd": 104.4,
+      "feesUsd": 2.85,
+      "peakPct": 1.871,
+      "troughPct": -4.784,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1793008778511,
+      "closedAt": 1793016506653,
+      "netUsd": 0.41,
+      "netPct": 0.14,
+      "reason": "yield_decay fee/aTVL 1h 0.04300454816485604% < 0.2% (2 cek)",
+      "basisUsd": 292.96,
+      "feesUsd": 0.72,
+      "peakPct": 0.141,
+      "troughPct": -0.157,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Macca-SOL",
+      "openedAt": 1793013277467,
+      "closedAt": 1793016125877,
+      "netUsd": 0.76,
+      "netPct": 0.731,
+      "reason": "fee_pace 0.004%/30m < 0.05%",
+      "basisUsd": 104.39,
+      "feesUsd": null,
+      "peakPct": -0.142,
+      "troughPct": -0.148,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "Macca-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793013349521,
+      "closedAt": 1793014488994,
+      "netUsd": 0.35,
+      "netPct": 0.336,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.38,
+      "feesUsd": 0,
+      "peakPct": -0.145,
+      "troughPct": -0.145,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "Macca-SOL",
+      "openedAt": 1793010384469,
+      "closedAt": 1793013201318,
+      "netUsd": -0.29,
+      "netPct": -0.281,
+      "reason": "fee_pace 0.008%/30m < 0.05%",
+      "basisUsd": 104.4,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.148,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "Macca-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793008837878,
+      "closedAt": 1793011661701,
+      "netUsd": -0.17,
+      "netPct": -0.161,
+      "reason": "fee_pace 0.001%/30m < 0.05%",
+      "basisUsd": 104.41,
+      "feesUsd": 0,
+      "peakPct": -0.148,
+      "troughPct": -0.149,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1793000035149,
+      "closedAt": 1793010959129,
+      "netUsd": 0.71,
+      "netPct": 0.682,
+      "reason": "checkpoint_3h pnl -0.22% < 1%",
+      "basisUsd": 104.37,
+      "feesUsd": 4.54,
+      "peakPct": 2.33,
+      "troughPct": -5.431,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1793007210753,
+      "closedAt": 1793009095359,
+      "netUsd": 0.12,
+      "netPct": 0.118,
+      "reason": "oor_above 19m",
+      "basisUsd": 104.4,
+      "feesUsd": 0,
+      "peakPct": -0.147,
+      "troughPct": -0.148,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793007265876,
+      "closedAt": 1793008701499,
+      "netUsd": 0.19,
+      "netPct": 0.185,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.4,
+      "feesUsd": 0,
+      "peakPct": -0.144,
+      "troughPct": -0.148,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793005916177,
+      "closedAt": 1793007651293,
+      "netUsd": 0.45,
+      "netPct": 0.434,
+      "reason": "oor_above 19m",
+      "basisUsd": 104.38,
+      "feesUsd": 0,
+      "peakPct": -0.143,
+      "troughPct": -0.145,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793002035737,
+      "closedAt": 1793007105202,
+      "netUsd": 1.64,
+      "netPct": 1.57,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.35,
+      "feesUsd": null,
+      "peakPct": 0.482,
+      "troughPct": -0.322,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "SAPLING-SOL",
+      "openedAt": 1793002733645,
+      "closedAt": 1793005750892,
+      "netUsd": 1.54,
+      "netPct": 0.525,
+      "reason": "fee_pace 0.002%/30m < 0.05%",
+      "basisUsd": 292.9,
+      "feesUsd": null,
+      "peakPct": -0.033,
+      "troughPct": -0.052,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "SAPLING-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "RAYPAD-SOL",
+      "openedAt": 1793003686291,
+      "closedAt": 1793005460477,
+      "netUsd": -3.3,
+      "netPct": null,
+      "reason": "emergency m5 -21.86% s/b 23/0",
+      "basisUsd": 292.93,
+      "feesUsd": 15.02,
+      "peakPct": 3.441,
+      "troughPct": -3.125,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "RAYPAD-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1793000814772,
+      "closedAt": 1793003652814,
+      "netUsd": 0.4,
+      "netPct": 0.387,
+      "reason": "fee_pace 0.022%/30m < 0.05%",
+      "basisUsd": 104.37,
+      "feesUsd": 0.02,
+      "peakPct": -0.124,
+      "troughPct": -0.162,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1793000519532,
+      "closedAt": 1793003498068,
+      "netUsd": 0.53,
+      "netPct": 0.511,
+      "reason": "fee_pace 0.020%/30m < 0.05%",
+      "basisUsd": 104.36,
+      "feesUsd": 0.02,
+      "peakPct": -0.123,
+      "troughPct": -0.144,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792998093270,
+      "closedAt": 1793003022661,
+      "netUsd": -0.14,
+      "netPct": -0.13,
+      "reason": "fee_pace 0.038%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": 0.47,
+      "peakPct": 0.308,
+      "troughPct": -0.182,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792993889772,
+      "closedAt": 1793002608818,
+      "netUsd": -1.75,
+      "netPct": -0.599,
+      "reason": "fee_pace 0.035%/30m < 0.05%",
+      "basisUsd": 292.8,
+      "feesUsd": null,
+      "peakPct": 0.631,
+      "troughPct": 0,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1793000449711,
+      "closedAt": 1793001651504,
+      "netUsd": 0.34,
+      "netPct": 0.324,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.21,
+      "feesUsd": 0,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792998760405,
+      "closedAt": 1793000382650,
+      "netUsd": -0.03,
+      "netPct": -0.033,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.23,
+      "feesUsd": null,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1792999116780,
+      "closedAt": 1793000329496,
+      "netUsd": -0.01,
+      "netPct": -0.014,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.23,
+      "feesUsd": 0,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "CATE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1792996812902,
+      "closedAt": 1792999964322,
+      "netUsd": -0.14,
+      "netPct": null,
+      "reason": "fee_pace 0.046%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": null,
+      "peakPct": -0.08,
+      "troughPct": -0.147,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1792997763328,
+      "closedAt": 1792998997595,
+      "netUsd": 0.07,
+      "netPct": 0.066,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.38,
+      "feesUsd": 0,
+      "peakPct": -0.147,
+      "troughPct": -0.147,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "KLED-SOL",
+      "openedAt": 1792994931814,
+      "closedAt": 1792997951035,
+      "netUsd": -1.11,
+      "netPct": -0.38,
+      "reason": "fee_pace 0.000%/30m < 0.05%",
+      "basisUsd": 292.94,
+      "feesUsd": null,
+      "peakPct": -0.052,
+      "troughPct": -0.052,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "KLED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1792989352729,
+      "closedAt": 1792997666722,
+      "netUsd": -2.25,
+      "netPct": -2.155,
+      "reason": "emergency m5 -21.4% s/b 23/0",
+      "basisUsd": 104.39,
+      "feesUsd": 5.43,
+      "peakPct": 2.444,
+      "troughPct": -3.538,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1792995519520,
+      "closedAt": 1792996686119,
+      "netUsd": -0.22,
+      "netPct": -0.212,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.24,
+      "feesUsd": 0,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1792980530937,
+      "closedAt": 1792995430329,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 8.421,
+      "troughPct": -1.816,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792990996213,
+      "closedAt": 1792993817111,
+      "netUsd": 0.14,
+      "netPct": 0.132,
+      "reason": "fee_pace 0.016%/30m < 0.05%",
+      "basisUsd": 104.25,
+      "feesUsd": 0.02,
+      "peakPct": 0.012,
+      "troughPct": -0.004,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792983490898,
+      "closedAt": 1792991295557,
+      "netUsd": 5.3,
+      "netPct": null,
+      "reason": "yield_decay fee/aTVL 1h 0.13012815506902226% < 0.2% (2 cek)",
+      "basisUsd": 292.91,
+      "feesUsd": 3.79,
+      "peakPct": 1.022,
+      "troughPct": -0.019,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792988071175,
+      "closedAt": 1792990906577,
+      "netUsd": 1.91,
+      "netPct": 0.652,
+      "reason": "fee_pace 0.021%/30m < 0.05%",
+      "basisUsd": 292.77,
+      "feesUsd": null,
+      "peakPct": 0.08,
+      "troughPct": 0,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792988392572,
+      "closedAt": 1792989189039,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792987721763,
+      "closedAt": 1792987939201,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": null,
+      "troughPct": null,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792987033155,
+      "closedAt": 1792987625027,
+      "netUsd": 0.46,
+      "netPct": 0.157,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.051,
+      "troughPct": -0.052,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792986723959,
+      "closedAt": 1792987354844,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0.002,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "PMUP-SOL",
+      "openedAt": 1792984771284,
+      "closedAt": 1792986486701,
+      "netUsd": 0.64,
+      "netPct": 0.617,
+      "reason": "emergency m5 -16.64% s/b 12/0",
+      "basisUsd": 104.37,
+      "feesUsd": 6.01,
+      "peakPct": 2.591,
+      "troughPct": -1.917,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "PMUP-SOL: lolos filter v3.2 + anti-scam G1-G10, 56 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1792985504707,
+      "closedAt": 1792986422633,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792985433384,
+      "closedAt": 1792986418524,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0.002,
+      "troughPct": 0,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792984128174,
+      "closedAt": 1792985301541,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0.003,
+      "troughPct": -0.003,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "CATE-SOL",
+      "openedAt": 1792983856083,
+      "closedAt": 1792985297543,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.147,
+      "troughPct": -0.147,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792983145513,
+      "closedAt": 1792984019788,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792982175326,
+      "closedAt": 1792982837382,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0,
+      "troughPct": -0.002,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792980891434,
+      "closedAt": 1792982040959,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.147,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "LMAO!-SOL",
+      "openedAt": 1792979877509,
+      "closedAt": 1792981749673,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.051,
+      "troughPct": -0.052,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792980186417,
+      "closedAt": 1792981468930,
+      "netUsd": 0.14,
+      "netPct": 0.049,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.93,
+      "feesUsd": 0,
+      "peakPct": -0.053,
+      "troughPct": -0.053,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792969789596,
+      "closedAt": 1792980808347,
+      "netUsd": -2.14,
+      "netPct": -2.054,
+      "reason": "checkpoint_3h pnl -0.74% < 1%",
+      "basisUsd": 104.25,
+      "feesUsd": null,
+      "peakPct": 1.415,
+      "troughPct": -1.425,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1792977850492,
+      "closedAt": 1792980462565,
+      "netUsd": -0.48,
+      "netPct": -0.46,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.4,
+      "feesUsd": null,
+      "peakPct": -0.117,
+      "troughPct": -0.144,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792977927337,
+      "closedAt": 1792979534661,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.145,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "Pokémon-SOL",
+      "openedAt": 1792976243923,
+      "closedAt": 1792979112464,
+      "netUsd": -0.33,
+      "netPct": -0.313,
+      "reason": "fee_pace 0.031%/30m < 0.05%",
+      "basisUsd": 104.39,
+      "feesUsd": null,
+      "peakPct": -0.131,
+      "troughPct": -0.155,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "Pokémon-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792977264098,
+      "closedAt": 1792979068127,
+      "netUsd": -0.65,
+      "netPct": -0.221,
+      "reason": "emergency m5 -99.92% s/b 12/0",
+      "basisUsd": 292.79,
+      "feesUsd": 0.47,
+      "peakPct": 0.033,
+      "troughPct": -0.013,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792974925182,
+      "closedAt": 1792977777280,
+      "netUsd": -1.42,
+      "netPct": -0.484,
+      "reason": "fee_pace 0.008%/30m < 0.05%",
+      "basisUsd": 292.8,
+      "feesUsd": 0.04,
+      "peakPct": 0.013,
+      "troughPct": 0.003,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792974882625,
+      "closedAt": 1792977110937,
+      "netUsd": 1.95,
+      "netPct": null,
+      "reason": "emergency m5 -99.92% s/b 8/0",
+      "basisUsd": 292.96,
+      "feesUsd": 3.4,
+      "peakPct": 1.092,
+      "troughPct": -0.032,
+      "closeNote": "Exit darurat: harga turun -12% dalam 5 menit dengan tekanan jual tinggi.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "LAUNCH-SOL",
+      "openedAt": 1792972323787,
+      "closedAt": 1792976141686,
+      "netUsd": 0.86,
+      "netPct": 0.821,
+      "reason": "fee_pace 0.044%/30m < 0.05%",
+      "basisUsd": 104.38,
+      "feesUsd": 0.51,
+      "peakPct": 0.338,
+      "troughPct": -0.172,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "LAUNCH-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "BORDR-SOL",
+      "openedAt": 1792963359516,
+      "closedAt": 1792974435544,
+      "netUsd": 0.68,
+      "netPct": 0.234,
+      "reason": "checkpoint_3h pnl 0.36% < 1%",
+      "basisUsd": 292.95,
+      "feesUsd": 2.66,
+      "peakPct": 0.363,
+      "troughPct": -0.664,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "BORDR-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792970782464,
+      "closedAt": 1792973773078,
+      "netUsd": 0.2,
+      "netPct": 0.197,
+      "reason": "fee_pace 0.019%/30m < 0.05%",
+      "basisUsd": 104.25,
+      "feesUsd": 0.03,
+      "peakPct": 0.02,
+      "troughPct": -0.01,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792961739432,
+      "closedAt": 1792971996663,
+      "netUsd": 1.79,
+      "netPct": 0.611,
+      "reason": "yield_decay fee/aTVL 1h 0.15482051886487494% < 0.2% (2 cek)",
+      "basisUsd": 292.95,
+      "feesUsd": 5.01,
+      "peakPct": 1.007,
+      "troughPct": -0.359,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792969531956,
+      "closedAt": 1792970247367,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.145,
+      "troughPct": -0.145,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792968501899,
+      "closedAt": 1792969366693,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.001,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792966568427,
+      "closedAt": 1792967828332,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.078,
+      "troughPct": -0.08,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792965950665,
+      "closedAt": 1792966756929,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.142,
+      "troughPct": -0.149,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "DOPE-SOL",
+      "openedAt": 1792964385135,
+      "closedAt": 1792966149630,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.14,
+      "troughPct": -0.148,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792964662837,
+      "closedAt": 1792965814950,
+      "netUsd": -0.22,
+      "netPct": -0.207,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.4,
+      "feesUsd": 0,
+      "peakPct": -0.148,
+      "troughPct": -0.148,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792963097076,
+      "closedAt": 1792964262106,
+      "netUsd": -0.04,
+      "netPct": -0.036,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.4,
+      "feesUsd": 0,
+      "peakPct": -0.145,
+      "troughPct": -0.146,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792958819967,
+      "closedAt": 1792963607404,
+      "netUsd": 0.55,
+      "netPct": 0.523,
+      "reason": "oor_above 17m",
+      "basisUsd": 104.41,
+      "feesUsd": 0.59,
+      "peakPct": 0.421,
+      "troughPct": -0.359,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792959869308,
+      "closedAt": 1792962866345,
+      "netUsd": -0.37,
+      "netPct": -0.126,
+      "reason": "fee_pace 0.006%/30m < 0.05%",
+      "basisUsd": 292.96,
+      "feesUsd": 0.02,
+      "peakPct": -0.05,
+      "troughPct": -0.053,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "GTA6-SOL",
+      "openedAt": 1792957618566,
+      "closedAt": 1792960356804,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": 0.003,
+      "troughPct": -0.001,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792957263291,
+      "closedAt": 1792960127070,
+      "netUsd": 1.16,
+      "netPct": 0.395,
+      "reason": "oor_above 19m",
+      "basisUsd": 292.96,
+      "feesUsd": 1.38,
+      "peakPct": 0.418,
+      "troughPct": -0.053,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "NTRNDM-SOL",
+      "openedAt": 1792948031789,
+      "closedAt": 1792959069920,
+      "netUsd": -13.76,
+      "netPct": -4.698,
+      "reason": "checkpoint_3h pnl -4.22% < 1%",
+      "basisUsd": 292.97,
+      "feesUsd": 5.62,
+      "peakPct": 0.222,
+      "troughPct": -4.218,
+      "closeNote": "Checkpoint 3 jam: PnL di bawah +1%.",
+      "entryNote": "NTRNDM-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792955722234,
+      "closedAt": 1792958632367,
+      "netUsd": 0.05,
+      "netPct": 0.049,
+      "reason": "fee_pace 0.010%/30m < 0.05%",
+      "basisUsd": 104.41,
+      "feesUsd": 0.01,
+      "peakPct": -0.136,
+      "troughPct": -0.146,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792955300800,
+      "closedAt": 1792957523876,
+      "netUsd": 0.26,
+      "netPct": 0.245,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.26,
+      "feesUsd": 0.03,
+      "peakPct": 0.026,
+      "troughPct": 0.003,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "McRib-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792955663190,
+      "closedAt": 1792957193447,
+      "netUsd": -0.1,
+      "netPct": -0.034,
+      "reason": "oor_above 16m",
+      "basisUsd": 292.96,
+      "feesUsd": 0.02,
+      "peakPct": -0.047,
+      "troughPct": -0.051,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "DOPE-SOL",
+      "openedAt": 1792954370326,
+      "closedAt": 1792955587593,
+      "netUsd": -0.13,
+      "netPct": -0.129,
+      "reason": "oor_above 18m",
+      "basisUsd": 104.42,
+      "feesUsd": null,
+      "peakPct": -0.149,
+      "troughPct": -0.149,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "DOPE-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "HOOKED-SOL",
+      "openedAt": 1792951792488,
+      "closedAt": 1792955558873,
+      "netUsd": 0.33,
+      "netPct": 0.113,
+      "reason": "fee_pace 0.036%/30m < 0.05%",
+      "basisUsd": 292.96,
+      "feesUsd": 0.54,
+      "peakPct": 0.125,
+      "troughPct": -0.053,
+      "closeNote": "Laju fee terlalu rendah.",
+      "entryNote": "HOOKED-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "McRib-SOL",
+      "openedAt": 1792953699740,
+      "closedAt": 1792954938597,
+      "netUsd": null,
+      "netPct": null,
+      "reason": "state_position_gone",
+      "basisUsd": null,
+      "feesUsd": null,
+      "peakPct": -0.149,
+      "troughPct": -0.149,
+      "closeNote": null,
+      "entryNote": null
+    },
+    {
+      "symbol": "CLAUDIA-SOL",
+      "openedAt": 1792946694176,
+      "closedAt": 1792954299576,
+      "netUsd": 0.61,
+      "netPct": 0.583,
+      "reason": "yield_decay fee/aTVL 1h 0.05126581886616111% < 0.2% (2 cek)",
+      "basisUsd": 104.4,
+      "feesUsd": 0.7,
+      "peakPct": 0.178,
+      "troughPct": -0.664,
+      "closeNote": "Yield decay: fee/active-TVL 1 jam di bawah 0,2% pada 2 cek berturut-turut.",
+      "entryNote": "CLAUDIA-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "STONK-SOL",
+      "openedAt": 1792951832506,
+      "closedAt": 1792953600715,
+      "netUsd": 0.09,
+      "netPct": 0.086,
+      "reason": "oor_above 16m",
+      "basisUsd": 104.41,
+      "feesUsd": 0.01,
+      "peakPct": -0.136,
+      "troughPct": -0.144,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "STONK-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    },
+    {
+      "symbol": "███-SOL",
+      "openedAt": 1792945436659,
+      "closedAt": 1792951696054,
+      "netUsd": 10.12,
+      "netPct": 3.453,
+      "reason": "oor_above 17m",
+      "basisUsd": 292.95,
+      "feesUsd": null,
+      "peakPct": 2.911,
+      "troughPct": -0.693,
+      "closeNote": "Harga keluar range ke atas lebih dari 15 menit (posisi menganggur).",
+      "entryNote": "███-SOL: lolos filter v3.2 + anti-scam G1-G10, 70 bin bid_ask (-50%), SOL sebagai token Y."
+    }
+  ],
+  "equityCurve": [
+    {
+      "t": 1795569175790,
+      "usd": 913.31
+    },
+    {
+      "t": 1795572156006,
+      "usd": 913.44
+    },
+    {
+      "t": 1795575195582,
+      "usd": 913.47
+    },
+    {
+      "t": 1795578155243,
+      "usd": 913.36
+    },
+    {
+      "t": 1795581137096,
+      "usd": 913.44
+    },
+    {
+      "t": 1795584127512,
+      "usd": 913.47
+    },
+    {
+      "t": 1795587171325,
+      "usd": 913.43
+    },
+    {
+      "t": 1795591707199,
+      "usd": 913.51
+    },
+    {
+      "t": 1795595621423,
+      "usd": 913.55
+    },
+    {
+      "t": 1795598842927,
+      "usd": 913.68
+    },
+    {
+      "t": 1795601941484,
+      "usd": 913.67
+    },
+    {
+      "t": 1795605095193,
+      "usd": 913.67
+    },
+    {
+      "t": 1795608796902,
+      "usd": 913.69
+    },
+    {
+      "t": 1795612001699,
+      "usd": 913.66
+    },
+    {
+      "t": 1795615049219,
+      "usd": 913.87
+    },
+    {
+      "t": 1795618070123,
+      "usd": 913.9
+    },
+    {
+      "t": 1795621012997,
+      "usd": 913.72
+    },
+    {
+      "t": 1795624394272,
+      "usd": 913.67
+    },
+    {
+      "t": 1795627640021,
+      "usd": 913.51
+    },
+    {
+      "t": 1795631010663,
+      "usd": 913.31
+    },
+    {
+      "t": 1795633926676,
+      "usd": 913.2
+    },
+    {
+      "t": 1795636967208,
+      "usd": 913.12
+    },
+    {
+      "t": 1795639948955,
+      "usd": 913.12
+    },
+    {
+      "t": 1795642863270,
+      "usd": 913.06
+    },
+    {
+      "t": 1795645969362,
+      "usd": 913.13
+    },
+    {
+      "t": 1795649011647,
+      "usd": 913.14
+    },
+    {
+      "t": 1795651872620,
+      "usd": 913.08
+    },
+    {
+      "t": 1795654971528,
+      "usd": 913.01
+    },
+    {
+      "t": 1795657975849,
+      "usd": 913.04
+    },
+    {
+      "t": 1795660955837,
+      "usd": 912.96
+    },
+    {
+      "t": 1795663992538,
+      "usd": 913.02
+    },
+    {
+      "t": 1795666922926,
+      "usd": 912.99
+    },
+    {
+      "t": 1795669987714,
+      "usd": 913
+    },
+    {
+      "t": 1795672964268,
+      "usd": 913.08
+    },
+    {
+      "t": 1795675949508,
+      "usd": 913.1
+    },
+    {
+      "t": 1795678961991,
+      "usd": 913.04
+    },
+    {
+      "t": 1795681916455,
+      "usd": 913.05
+    },
+    {
+      "t": 1795684976006,
+      "usd": 913.03
+    },
+    {
+      "t": 1795687970693,
+      "usd": 913
+    },
+    {
+      "t": 1795690955488,
+      "usd": 913.13
+    },
+    {
+      "t": 1795693978113,
+      "usd": 913.05
+    },
+    {
+      "t": 1795696929771,
+      "usd": 913.01
+    },
+    {
+      "t": 1795700009730,
+      "usd": 913.04
+    },
+    {
+      "t": 1795703002173,
+      "usd": 912.96
+    },
+    {
+      "t": 1795705952824,
+      "usd": 913.16
+    },
+    {
+      "t": 1795708959745,
+      "usd": 913
+    },
+    {
+      "t": 1795711898936,
+      "usd": 913.04
+    },
+    {
+      "t": 1795714935149,
+      "usd": 913.06
+    },
+    {
+      "t": 1795717972172,
+      "usd": 912.96
+    },
+    {
+      "t": 1795720926506,
+      "usd": 912.95
+    },
+    {
+      "t": 1795723913024,
+      "usd": 912.96
+    },
+    {
+      "t": 1795726836920,
+      "usd": 912.96
+    },
+    {
+      "t": 1795729923436,
+      "usd": 912.88
+    },
+    {
+      "t": 1795732932206,
+      "usd": 912.99
+    },
+    {
+      "t": 1795735948437,
+      "usd": 913.04
+    },
+    {
+      "t": 1795738964033,
+      "usd": 912.99
+    },
+    {
+      "t": 1795741926559,
+      "usd": 912.95
+    },
+    {
+      "t": 1795744972625,
+      "usd": 912.9
+    },
+    {
+      "t": 1795747956248,
+      "usd": 912.74
+    },
+    {
+      "t": 1795750995418,
+      "usd": 912.65
+    },
+    {
+      "t": 1795753949672,
+      "usd": 912.65
+    },
+    {
+      "t": 1795757206097,
+      "usd": 912.6
+    },
+    {
+      "t": 1795760234874,
+      "usd": 912.6
+    },
+    {
+      "t": 1795763249398,
+      "usd": 912.63
+    },
+    {
+      "t": 1795766177395,
+      "usd": 912.58
+    },
+    {
+      "t": 1795769235167,
+      "usd": 912.58
+    },
+    {
+      "t": 1795772287932,
+      "usd": 912.47
+    },
+    {
+      "t": 1795775248139,
+      "usd": 912.56
+    },
+    {
+      "t": 1795778278425,
+      "usd": 912.58
+    },
+    {
+      "t": 1795781221388,
+      "usd": 912.62
+    },
+    {
+      "t": 1795784230753,
+      "usd": 912.61
+    },
+    {
+      "t": 1795787250074,
+      "usd": 912.55
+    },
+    {
+      "t": 1795790242892,
+      "usd": 912.77
+    },
+    {
+      "t": 1795793240750,
+      "usd": 912.91
+    },
+    {
+      "t": 1795796249616,
+      "usd": 912.8
+    },
+    {
+      "t": 1795799244455,
+      "usd": 912.8
+    },
+    {
+      "t": 1795802249669,
+      "usd": 912.88
+    },
+    {
+      "t": 1795805247413,
+      "usd": 912.85
+    },
+    {
+      "t": 1795808230696,
+      "usd": 912.75
+    },
+    {
+      "t": 1795811223810,
+      "usd": 912.82
+    },
+    {
+      "t": 1795814266273,
+      "usd": 912.83
+    },
+    {
+      "t": 1795817248285,
+      "usd": 912.89
+    },
+    {
+      "t": 1795820250074,
+      "usd": 912.9
+    },
+    {
+      "t": 1795823227302,
+      "usd": 912.92
+    },
+    {
+      "t": 1795826237728,
+      "usd": 912.87
+    },
+    {
+      "t": 1795829225829,
+      "usd": 912.82
+    },
+    {
+      "t": 1795832162191,
+      "usd": 912.79
+    },
+    {
+      "t": 1795835248022,
+      "usd": 912.89
+    },
+    {
+      "t": 1795838218443,
+      "usd": 912.87
+    },
+    {
+      "t": 1795841254512,
+      "usd": 912.9
+    },
+    {
+      "t": 1795844202255,
+      "usd": 912.95
+    },
+    {
+      "t": 1795847197870,
+      "usd": 912.95
+    },
+    {
+      "t": 1795850279035,
+      "usd": 912.99
+    },
+    {
+      "t": 1795853255264,
+      "usd": 912.99
+    },
+    {
+      "t": 1795856222804,
+      "usd": 913.01
+    },
+    {
+      "t": 1795859549793,
+      "usd": 913.02
+    },
+    {
+      "t": 1795862550808,
+      "usd": 913.05
+    },
+    {
+      "t": 1795865563322,
+      "usd": 913.08
+    },
+    {
+      "t": 1795868600457,
+      "usd": 913.02
+    },
+    {
+      "t": 1795871503217,
+      "usd": 913.05
+    },
+    {
+      "t": 1795874561437,
+      "usd": 913.14
+    },
+    {
+      "t": 1795877475125,
+      "usd": 913.11
+    },
+    {
+      "t": 1795880541506,
+      "usd": 913.12
+    },
+    {
+      "t": 1795883527141,
+      "usd": 913.13
+    },
+    {
+      "t": 1795886605661,
+      "usd": 913.11
+    },
+    {
+      "t": 1795889550733,
+      "usd": 913.15
+    },
+    {
+      "t": 1795892570154,
+      "usd": 913.1
+    },
+    {
+      "t": 1795895528768,
+      "usd": 913.11
+    },
+    {
+      "t": 1795898882913,
+      "usd": 913.13
+    },
+    {
+      "t": 1795902145931,
+      "usd": 913.19
+    },
+    {
+      "t": 1795905158992,
+      "usd": 913.09
+    },
+    {
+      "t": 1795908131748,
+      "usd": 913.08
+    },
+    {
+      "t": 1795911143439,
+      "usd": 913.14
+    },
+    {
+      "t": 1795914152072,
+      "usd": 913.17
+    },
+    {
+      "t": 1795917159287,
+      "usd": 913.13
+    },
+    {
+      "t": 1795920149353,
+      "usd": 913.15
+    },
+    {
+      "t": 1795923097592,
+      "usd": 913.13
+    },
+    {
+      "t": 1795926181238,
+      "usd": 913.14
+    },
+    {
+      "t": 1795929163926,
+      "usd": 913.11
+    },
+    {
+      "t": 1795932166031,
+      "usd": 913.02
+    },
+    {
+      "t": 1795935058380,
+      "usd": 913.05
+    },
+    {
+      "t": 1795938144208,
+      "usd": 913.03
+    },
+    {
+      "t": 1795941148019,
+      "usd": 913.18
+    },
+    {
+      "t": 1795944178358,
+      "usd": 913.25
+    },
+    {
+      "t": 1795947065893,
+      "usd": 913.3
+    },
+    {
+      "t": 1795950167875,
+      "usd": 913.27
+    },
+    {
+      "t": 1795953466496,
+      "usd": 913.13
+    },
+    {
+      "t": 1795956787596,
+      "usd": 913.13
+    },
+    {
+      "t": 1795960036116,
+      "usd": 912.94
+    },
+    {
+      "t": 1795963281612,
+      "usd": 912.81
+    },
+    {
+      "t": 1795966658269,
+      "usd": 912.79
+    },
+    {
+      "t": 1795969964746,
+      "usd": 912.79
+    },
+    {
+      "t": 1795973280081,
+      "usd": 912.88
+    },
+    {
+      "t": 1795976390731,
+      "usd": 912.77
+    },
+    {
+      "t": 1795979569017,
+      "usd": 912.71
+    },
+    {
+      "t": 1795982523798,
+      "usd": 912.76
+    },
+    {
+      "t": 1795985550076,
+      "usd": 912.85
+    },
+    {
+      "t": 1795988566084,
+      "usd": 913.1
+    },
+    {
+      "t": 1795991536359,
+      "usd": 913.12
+    },
+    {
+      "t": 1795994587849,
+      "usd": 913.19
+    },
+    {
+      "t": 1795997472815,
+      "usd": 912.93
+    },
+    {
+      "t": 1796000510574,
+      "usd": 912.93
+    },
+    {
+      "t": 1796003547344,
+      "usd": 912.94
+    },
+    {
+      "t": 1796006483855,
+      "usd": 912.86
+    },
+    {
+      "t": 1796009535163,
+      "usd": 912.86
+    },
+    {
+      "t": 1796012566961,
+      "usd": 912.85
+    },
+    {
+      "t": 1796015491521,
+      "usd": 912.8
+    },
+    {
+      "t": 1796018560466,
+      "usd": 912.87
+    },
+    {
+      "t": 1796021553888,
+      "usd": 912.82
+    },
+    {
+      "t": 1796024468083,
+      "usd": 912.9
+    },
+    {
+      "t": 1796027532069,
+      "usd": 912.9
+    },
+    {
+      "t": 1796030598791,
+      "usd": 912.94
+    },
+    {
+      "t": 1796033550896,
+      "usd": 912.95
+    },
+    {
+      "t": 1796036545999,
+      "usd": 912.9
+    },
+    {
+      "t": 1796039544321,
+      "usd": 912.97
+    },
+    {
+      "t": 1796042564159,
+      "usd": 912.96
+    },
+    {
+      "t": 1796045866431,
+      "usd": 913.01
+    },
+    {
+      "t": 1796048906536,
+      "usd": 913.09
+    },
+    {
+      "t": 1796051988871,
+      "usd": 913.06
+    },
+    {
+      "t": 1796055145419,
+      "usd": 913.05
+    },
+    {
+      "t": 1796058141026,
+      "usd": 913.04
+    },
+    {
+      "t": 1796061170419,
+      "usd": 913.05
+    },
+    {
+      "t": 1796064163585,
+      "usd": 913.1
+    },
+    {
+      "t": 1796067152269,
+      "usd": 913.14
+    },
+    {
+      "t": 1796070110879,
+      "usd": 913.15
+    },
+    {
+      "t": 1796073150285,
+      "usd": 912.99
+    },
+    {
+      "t": 1796076139709,
+      "usd": 912.93
+    },
+    {
+      "t": 1796079125370,
+      "usd": 912.87
+    },
+    {
+      "t": 1796082135651,
+      "usd": 912.67
+    },
+    {
+      "t": 1796085085531,
+      "usd": 912.81
+    },
+    {
+      "t": 1796088183893,
+      "usd": 912.8
+    },
+    {
+      "t": 1796091146961,
+      "usd": 912.66
+    },
+    {
+      "t": 1796094140985,
+      "usd": 912.47
+    },
+    {
+      "t": 1796097168796,
+      "usd": 912.47
+    },
+    {
+      "t": 1796100386129,
+      "usd": 912.53
+    },
+    {
+      "t": 1796103806450,
+      "usd": 912.54
+    },
+    {
+      "t": 1796107030905,
+      "usd": 912.61
+    },
+    {
+      "t": 1796110004632,
+      "usd": 912.62
+    },
+    {
+      "t": 1796113071540,
+      "usd": 912.6
+    },
+    {
+      "t": 1796116017513,
+      "usd": 912.51
+    },
+    {
+      "t": 1796118972616,
+      "usd": 912.54
+    },
+    {
+      "t": 1796122012641,
+      "usd": 912.51
+    },
+    {
+      "t": 1796124986900,
+      "usd": 912.49
+    },
+    {
+      "t": 1796128047263,
+      "usd": 912.47
+    },
+    {
+      "t": 1796131059493,
+      "usd": 912.47
+    },
+    {
+      "t": 1796134066842,
+      "usd": 912.59
+    },
+    {
+      "t": 1796137060386,
+      "usd": 912.51
+    },
+    {
+      "t": 1796140386719,
+      "usd": 912.56
+    },
+    {
+      "t": 1796143700437,
+      "usd": 912.53
+    },
+    {
+      "t": 1796146866405,
+      "usd": 912.55
+    },
+    {
+      "t": 1796149941957,
+      "usd": 912.6
+    },
+    {
+      "t": 1796153244343,
+      "usd": 912.51
+    },
+    {
+      "t": 1796156207376,
+      "usd": 912.53
+    },
+    {
+      "t": 1796159281275,
+      "usd": 912.57
+    },
+    {
+      "t": 1796162510804,
+      "usd": 912.59
+    },
+    {
+      "t": 1796165829720,
+      "usd": 912.72
+    },
+    {
+      "t": 1796168752662,
+      "usd": 912.72
+    },
+    {
+      "t": 1796171837778,
+      "usd": 912.75
+    },
+    {
+      "t": 1796174848373,
+      "usd": 912.77
+    },
+    {
+      "t": 1796177880063,
+      "usd": 912.77
+    },
+    {
+      "t": 1796180816495,
+      "usd": 912.75
+    },
+    {
+      "t": 1796183848712,
+      "usd": 912.72
+    },
+    {
+      "t": 1796186760308,
+      "usd": 912.66
+    },
+    {
+      "t": 1796189849606,
+      "usd": 912.71
+    },
+    {
+      "t": 1796192871031,
+      "usd": 912.76
+    },
+    {
+      "t": 1796195904469,
+      "usd": 912.75
+    },
+    {
+      "t": 1796198829002,
+      "usd": 912.55
+    },
+    {
+      "t": 1796201826575,
+      "usd": 912.63
+    },
+    {
+      "t": 1796204753361,
+      "usd": 912.77
+    },
+    {
+      "t": 1796207831421,
+      "usd": 912.77
+    },
+    {
+      "t": 1796210853523,
+      "usd": 912.76
+    },
+    {
+      "t": 1796213864669,
+      "usd": 912.7
+    },
+    {
+      "t": 1796216853875,
+      "usd": 912.79
+    },
+    {
+      "t": 1796219780857,
+      "usd": 912.73
+    },
+    {
+      "t": 1796222851607,
+      "usd": 912.83
+    },
+    {
+      "t": 1796225791232,
+      "usd": 912.85
+    },
+    {
+      "t": 1796228849344,
+      "usd": 912.82
+    },
+    {
+      "t": 1796231847400,
+      "usd": 912.8
+    },
+    {
+      "t": 1796234853291,
+      "usd": 912.8
+    },
+    {
+      "t": 1796237862153,
+      "usd": 912.82
+    },
+    {
+      "t": 1796241058871,
+      "usd": 912.69
+    },
+    {
+      "t": 1796244156698,
+      "usd": 912.7
+    },
+    {
+      "t": 1796247149832,
+      "usd": 912.82
+    },
+    {
+      "t": 1796250143605,
+      "usd": 912.88
+    },
+    {
+      "t": 1796253153774,
+      "usd": 913.01
+    },
+    {
+      "t": 1796256139475,
+      "usd": 913.12
+    },
+    {
+      "t": 1796259071139,
+      "usd": 913.02
+    },
+    {
+      "t": 1796262142113,
+      "usd": 912.95
+    },
+    {
+      "t": 1796265045863,
+      "usd": 913.01
+    },
+    {
+      "t": 1796268155838,
+      "usd": 912.99
+    },
+    {
+      "t": 1796271124570,
+      "usd": 912.99
+    },
+    {
+      "t": 1796274155776,
+      "usd": 913.12
+    },
+    {
+      "t": 1796277142655,
+      "usd": 913.59
+    },
+    {
+      "t": 1796280067674,
+      "usd": 913.57
+    },
+    {
+      "t": 1796283130778,
+      "usd": 913.98
+    },
+    {
+      "t": 1796286126984,
+      "usd": 913.82
+    },
+    {
+      "t": 1796289125683,
+      "usd": 913.83
+    },
+    {
+      "t": 1796292047405,
+      "usd": 914.16
+    },
+    {
+      "t": 1796295132389,
+      "usd": 914.23
+    },
+    {
+      "t": 1796298079684,
+      "usd": 914.34
+    },
+    {
+      "t": 1796301136703,
+      "usd": 914.53
+    },
+    {
+      "t": 1796304421489,
+      "usd": 914.46
+    },
+    {
+      "t": 1796307617044,
+      "usd": 913.91
+    },
+    {
+      "t": 1796310770683,
+      "usd": 913.93
+    },
+    {
+      "t": 1796314057207,
+      "usd": 913.49
+    },
+    {
+      "t": 1796317019091,
+      "usd": 913.5
+    },
+    {
+      "t": 1796320366753,
+      "usd": 913.62
+    },
+    {
+      "t": 1796323619239,
+      "usd": 913.77
+    },
+    {
+      "t": 1796326635793,
+      "usd": 913.95
+    },
+    {
+      "t": 1796329546859,
+      "usd": 913.72
+    },
+    {
+      "t": 1796332646771,
+      "usd": 913.58
+    },
+    {
+      "t": 1796335645932,
+      "usd": 913.3
+    },
+    {
+      "t": 1796338629766,
+      "usd": 913.28
+    },
+    {
+      "t": 1796341641681,
+      "usd": 913.42
+    },
+    {
+      "t": 1796344662889,
+      "usd": 913.35
+    },
+    {
+      "t": 1796347663344,
+      "usd": 913.4
+    },
+    {
+      "t": 1796350575697,
+      "usd": 913.51
+    },
+    {
+      "t": 1796353658042,
+      "usd": 913.48
+    },
+    {
+      "t": 1796356609571,
+      "usd": 913.56
+    },
+    {
+      "t": 1796359605158,
+      "usd": 913.68
+    },
+    {
+      "t": 1796362659458,
+      "usd": 913.8
+    },
+    {
+      "t": 1796365530027,
+      "usd": 913.82
+    },
+    {
+      "t": 1796368629787,
+      "usd": 913.69
+    },
+    {
+      "t": 1796371626133,
+      "usd": 913.86
+    },
+    {
+      "t": 1796374643746,
+      "usd": 913.86
+    },
+    {
+      "t": 1796377666965,
+      "usd": 913.89
+    },
+    {
+      "t": 1796380657098,
+      "usd": 913.72
+    },
+    {
+      "t": 1796383651766,
+      "usd": 913.83
+    },
+    {
+      "t": 1796386735629,
+      "usd": 913.89
+    },
+    {
+      "t": 1796389583345,
+      "usd": 914.08
+    },
+    {
+      "t": 1796392649362,
+      "usd": 913.97
+    },
+    {
+      "t": 1796395659249,
+      "usd": 914.27
+    },
+    {
+      "t": 1796398684457,
+      "usd": 914.3
+    },
+    {
+      "t": 1796401974936,
+      "usd": 914.36
+    },
+    {
+      "t": 1796405215368,
+      "usd": 914.32
+    },
+    {
+      "t": 1796408327259,
+      "usd": 914.59
+    },
+    {
+      "t": 1796411504231,
+      "usd": 914.62
+    },
+    {
+      "t": 1796414849932,
+      "usd": 914.9
+    },
+    {
+      "t": 1796417779550,
+      "usd": 914.85
+    },
+    {
+      "t": 1796420834012,
+      "usd": 915.01
+    },
+    {
+      "t": 1796423835347,
+      "usd": 915.09
+    },
+    {
+      "t": 1796426807112,
+      "usd": 915.76
+    },
+    {
+      "t": 1796429864288,
+      "usd": 915.78
+    },
+    {
+      "t": 1796432837780,
+      "usd": 915.98
+    },
+    {
+      "t": 1796435854508,
+      "usd": 916.2
+    },
+    {
+      "t": 1796438847161,
+      "usd": 916.06
+    },
+    {
+      "t": 1796441849108,
+      "usd": 915.85
+    },
+    {
+      "t": 1796444853186,
+      "usd": 915.78
+    },
+    {
+      "t": 1796447986364,
+      "usd": 915.67
+    },
+    {
+      "t": 1796451200931,
+      "usd": 915.69
+    },
+    {
+      "t": 1796454475597,
+      "usd": 915.68
+    },
+    {
+      "t": 1796457765408,
+      "usd": 915.7
+    },
+    {
+      "t": 1796460750932,
+      "usd": 915.66
+    },
+    {
+      "t": 1796463752992,
+      "usd": 915.76
+    },
+    {
+      "t": 1796466752494,
+      "usd": 916.04
+    },
+    {
+      "t": 1796469742320,
+      "usd": 915.88
+    },
+    {
+      "t": 1796472676563,
+      "usd": 916.01
+    },
+    {
+      "t": 1796475740671,
+      "usd": 916.39
+    },
+    {
+      "t": 1796478756280,
+      "usd": 916.24
+    },
+    {
+      "t": 1796481741553,
+      "usd": 916
+    },
+    {
+      "t": 1796484724837,
+      "usd": 916.17
+    },
+    {
+      "t": 1796487797461,
+      "usd": 916.32
+    },
+    {
+      "t": 1796490749482,
+      "usd": 916.12
+    },
+    {
+      "t": 1796493755996,
+      "usd": 915.81
+    },
+    {
+      "t": 1796496750977,
+      "usd": 915.94
+    },
+    {
+      "t": 1796499711413,
+      "usd": 916.07
+    },
+    {
+      "t": 1796502734790,
+      "usd": 915.88
+    },
+    {
+      "t": 1796505791145,
+      "usd": 915.78
+    },
+    {
+      "t": 1796508630815,
+      "usd": 915.73
+    },
+    {
+      "t": 1796511752677,
+      "usd": 916.02
+    },
+    {
+      "t": 1796514756008,
+      "usd": 915.89
+    },
+    {
+      "t": 1796517744905,
+      "usd": 915.73
+    },
+    {
+      "t": 1796520737222,
+      "usd": 915.53
+    },
+    {
+      "t": 1796523716886,
+      "usd": 915.4
+    },
+    {
+      "t": 1796526759340,
+      "usd": 915.31
+    },
+    {
+      "t": 1796529744136,
+      "usd": 915.33
+    },
+    {
+      "t": 1796532660476,
+      "usd": 915.4
+    },
+    {
+      "t": 1796535764049,
+      "usd": 915.41
+    },
+    {
+      "t": 1796538740831,
+      "usd": 915.45
+    },
+    {
+      "t": 1796541768097,
+      "usd": 915.46
+    },
+    {
+      "t": 1796544744792,
+      "usd": 915.36
+    },
+    {
+      "t": 1796547746363,
+      "usd": 915.42
+    },
+    {
+      "t": 1796550757397,
+      "usd": 915.36
+    },
+    {
+      "t": 1796553731292,
+      "usd": 915.24
+    },
+    {
+      "t": 1796556753695,
+      "usd": 915.15
+    },
+    {
+      "t": 1796559803369,
+      "usd": 915.13
+    },
+    {
+      "t": 1796562767985,
+      "usd": 914.89
+    },
+    {
+      "t": 1796565737421,
+      "usd": 915.04
+    },
+    {
+      "t": 1796568677396,
+      "usd": 914.99
+    },
+    {
+      "t": 1796571756081,
+      "usd": 914.83
+    },
+    {
+      "t": 1796574752014,
+      "usd": 914.61
+    },
+    {
+      "t": 1796577794702,
+      "usd": 914.78
+    },
+    {
+      "t": 1796580760594,
+      "usd": 914.84
+    },
+    {
+      "t": 1796583743231,
+      "usd": 914.83
+    },
+    {
+      "t": 1796586681070,
+      "usd": 914.81
+    },
+    {
+      "t": 1796589726375,
+      "usd": 914.75
+    },
+    {
+      "t": 1796592753488,
+      "usd": 914.81
+    },
+    {
+      "t": 1796595787343,
+      "usd": 914.92
+    },
+    {
+      "t": 1796598697917,
+      "usd": 914.99
+    },
+    {
+      "t": 1796601744945,
+      "usd": 914.97
+    },
+    {
+      "t": 1796604744672,
+      "usd": 914.94
+    },
+    {
+      "t": 1796607744490,
+      "usd": 915.06
+    },
+    {
+      "t": 1796610747663,
+      "usd": 914.86
+    },
+    {
+      "t": 1796613776468,
+      "usd": 914.9
+    },
+    {
+      "t": 1796616666655,
+      "usd": 914.92
+    },
+    {
+      "t": 1796619770743,
+      "usd": 914.84
+    },
+    {
+      "t": 1796622666088,
+      "usd": 914.92
+    },
+    {
+      "t": 1796625748950,
+      "usd": 914.78
+    },
+    {
+      "t": 1796628753797,
+      "usd": 914.79
+    },
+    {
+      "t": 1796631812012,
+      "usd": 914.75
+    },
+    {
+      "t": 1796634715595,
+      "usd": 914.68
+    },
+    {
+      "t": 1796637757534,
+      "usd": 914.68
+    },
+    {
+      "t": 1796640642920,
+      "usd": 914.76
+    },
+    {
+      "t": 1796643738915,
+      "usd": 914.73
+    },
+    {
+      "t": 1796646743132,
+      "usd": 914.83
+    },
+    {
+      "t": 1796649776605,
+      "usd": 914.94
+    },
+    {
+      "t": 1796652729955,
+      "usd": 914.97
+    },
+    {
+      "t": 1796655768568,
+      "usd": 914.94
+    },
+    {
+      "t": 1796658744018,
+      "usd": 914.92
+    },
+    {
+      "t": 1796661715451,
+      "usd": 915.14
+    },
+    {
+      "t": 1796664757603,
+      "usd": 915.19
+    },
+    {
+      "t": 1796667772557,
+      "usd": 915.01
+    },
+    {
+      "t": 1796670692689,
+      "usd": 915.26
+    },
+    {
+      "t": 1796673695326,
+      "usd": 915.26
+    },
+    {
+      "t": 1796676657067,
+      "usd": 915.29
+    },
+    {
+      "t": 1796679731627,
+      "usd": 915.3
+    },
+    {
+      "t": 1796682716299,
+      "usd": 915.31
+    },
+    {
+      "t": 1796685725579,
+      "usd": 915.25
+    },
+    {
+      "t": 1796688729783,
+      "usd": 915.34
+    },
+    {
+      "t": 1796691714888,
+      "usd": 915.4
+    },
+    {
+      "t": 1796694654828,
+      "usd": 915.37
+    },
+    {
+      "t": 1796697747662,
+      "usd": 915.31
+    },
+    {
+      "t": 1796701036656,
+      "usd": 915.32
+    },
+    {
+      "t": 1796704004634,
+      "usd": 915.29
+    },
+    {
+      "t": 1796707085359,
+      "usd": 915.23
+    },
+    {
+      "t": 1796709958931,
+      "usd": 915.21
+    },
+    {
+      "t": 1796713038948,
+      "usd": 915.2
+    },
+    {
+      "t": 1796716033946,
+      "usd": 915.27
+    },
+    {
+      "t": 1796719036540,
+      "usd": 915.32
+    },
+    {
+      "t": 1796722056263,
+      "usd": 915.12
+    },
+    {
+      "t": 1796725043564,
+      "usd": 915.18
+    },
+    {
+      "t": 1796727967944,
+      "usd": 915.19
+    },
+    {
+      "t": 1796731055184,
+      "usd": 915.14
+    },
+    {
+      "t": 1796734039895,
+      "usd": 915.18
+    },
+    {
+      "t": 1796737003599,
+      "usd": 915.22
+    },
+    {
+      "t": 1796740068122,
+      "usd": 915.24
+    },
+    {
+      "t": 1796743062023,
+      "usd": 915.42
+    },
+    {
+      "t": 1796745998314,
+      "usd": 915.46
+    },
+    {
+      "t": 1796749055549,
+      "usd": 915.41
+    },
+    {
+      "t": 1796752284951,
+      "usd": 915.21
+    },
+    {
+      "t": 1796755693817,
+      "usd": 915.01
+    },
+    {
+      "t": 1796758956768,
+      "usd": 915.14
+    },
+    {
+      "t": 1796762888395,
+      "usd": 915.21
+    },
+    {
+      "t": 1796766133061,
+      "usd": 915.23
+    },
+    {
+      "t": 1796769168473,
+      "usd": 915.24
+    },
+    {
+      "t": 1796772191883,
+      "usd": 915.2
+    },
+    {
+      "t": 1796775145340,
+      "usd": 915.21
+    },
+    {
+      "t": 1796778160281,
+      "usd": 915.22
+    },
+    {
+      "t": 1796781142505,
+      "usd": 915.18
+    },
+    {
+      "t": 1796784488253,
+      "usd": 915.32
+    },
+    {
+      "t": 1796798595857,
+      "usd": 915.29
+    }
+  ],
+  "engine": {
+    "label": "Buku mesin gmsol-live-v3.2 r4.7.12",
+    "note": "Buku mesin GMSOL: modal dikunci saat deploy; PnL = equity - modal kunci, hanya sejak lock. Riwayat sebelum deploy tidak masuk PnL.",
+    "capitalLockedAt": "2026-10-22T13:56:11.712Z",
+    "capitalUsd": 961.86,
+    "equityUsd": 915.29,
+    "pnlUsd": -46.57,
+    "pnlPct": -4.842,
+    "realizedUsd": -34.81,
+    "unrealizedUsd": 0,
+    "totalFloorUsd": 480.93,
+    "dayFloorUsd": 686.6,
+    "maxOpen": 8,
+    "openCount": 0,
+    "closedCount": 200,
+    "winRatePct": 44
+  },
+  "ledger": {
+    "flows": [],
+    "owners": [],
+    "costs": {
+      "gasUsd": 0.96,
+      "swapFeesUsd": null,
+      "items": []
+    }
+  },
   "history": {
     "closes": [
       {
@@ -3009,21 +7744,12 @@
     "spec": "gmsol-live-v3.2 r4.7.12",
     "t0At": 1792677371712
   },
-  "ledger": {
-    "flows": [],
-    "owners": [],
-    "costs": {
-      "gasUsd": 0.96,
-      "swapFeesUsd": null,
-      "items": []
-    }
-  },
   "wallet": {
     "label": "Isi wallet, termasuk cadangan 0,3 SOL",
     "note": "Seluruh isi wallet GMSOL: SOL bebas (termasuk cadangan 0,3 SOL) + posisi LP + fee belum diklaim. BUKAN headline; headline = equity mesin sejak lock.",
-    "asOf": 1796798083849,
+    "asOf": 1796798660483,
     "source": "RPC publik + SDK DLMM + harga Jupiter publik (tanpa key)",
-    "solPriceUsd": 59.51,
+    "solPriceUsd": 59.37,
     "freeSol": 0.0047,
     "freeSolUsd": 0.28,
     "tokens": [
@@ -3031,7 +7757,7 @@
         "id": "token#14",
         "symbol": "MET",
         "amount": 0.000635,
-        "priceUsd": 0.161093,
+        "priceUsd": 0.16045,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3041,7 +7767,7 @@
         "id": null,
         "symbol": "GTA6",
         "amount": 2.238247339,
-        "priceUsd": 0.00114688,
+        "priceUsd": 0.00114704,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3121,7 +7847,7 @@
         "id": null,
         "symbol": "USDC",
         "amount": 0.002,
-        "priceUsd": 0.999707,
+        "priceUsd": 0.999688,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3210,9 +7936,9 @@
   "walletShared": {
     "label": "Isi wallet, termasuk cadangan 0,3 SOL",
     "note": "Seluruh isi wallet GMSOL: SOL bebas (termasuk cadangan 0,3 SOL) + posisi LP + fee belum diklaim. BUKAN headline; headline = equity mesin sejak lock.",
-    "asOf": 1796798083849,
+    "asOf": 1796798660483,
     "source": "RPC publik + SDK DLMM + harga Jupiter publik (tanpa key)",
-    "solPriceUsd": 59.51,
+    "solPriceUsd": 59.37,
     "freeSol": 0.0047,
     "freeSolUsd": 0.28,
     "tokens": [
@@ -3220,7 +7946,7 @@
         "id": "token#14",
         "symbol": "MET",
         "amount": 0.000635,
-        "priceUsd": 0.161093,
+        "priceUsd": 0.16045,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3230,7 +7956,7 @@
         "id": null,
         "symbol": "GTA6",
         "amount": 2.238247339,
-        "priceUsd": 0.00114688,
+        "priceUsd": 0.00114704,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3310,7 +8036,7 @@
         "id": null,
         "symbol": "USDC",
         "amount": 0.002,
-        "priceUsd": 0.999707,
+        "priceUsd": 0.999688,
         "usd": 0,
         "quotedUsd": 0,
         "countedUsd": 0,
@@ -3398,1944 +8124,1953 @@
   },
   "walletCurve": [
     {
-      "t": 1794206213829,
-      "usd": 70.21,
+      "t": 1794206809689,
+      "usd": 70.01,
       "sol": 0.8153
     },
     {
-      "t": 1794212807920,
-      "usd": 70.5,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794220010486,
+      "t": 1794213405956,
       "usd": 70.27,
       "sol": 0.8153
     },
     {
-      "t": 1794227211482,
-      "usd": 70.53,
+      "t": 1794220913598,
+      "usd": 69.97,
       "sol": 0.8153
     },
     {
-      "t": 1794234137575,
+      "t": 1794227808996,
+      "usd": 70.63,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794234714393,
       "usd": 70.84,
       "sol": 0.8153
     },
     {
-      "t": 1794240705542,
-      "usd": 71.15,
+      "t": 1794241648115,
+      "usd": 70.57,
       "sol": 0.8153
     },
     {
-      "t": 1794247607832,
-      "usd": 70.67,
+      "t": 1794248211851,
+      "usd": 70.35,
       "sol": 0.8153
     },
     {
-      "t": 1794254515935,
-      "usd": 70.41,
+      "t": 1794255108093,
+      "usd": 70.66,
       "sol": 0.8153
     },
     {
-      "t": 1794260805229,
-      "usd": 70.29,
+      "t": 1794261406597,
+      "usd": 70.38,
       "sol": 0.8153
     },
     {
-      "t": 1794267109877,
-      "usd": 70.5,
+      "t": 1794267709292,
+      "usd": 70.51,
       "sol": 0.8153
     },
     {
-      "t": 1794273415454,
-      "usd": 70.52,
+      "t": 1794274011894,
+      "usd": 70.54,
       "sol": 0.8153
     },
     {
-      "t": 1794280014113,
-      "usd": 70.17,
+      "t": 1794280613554,
+      "usd": 70.18,
       "sol": 0.8153
     },
     {
-      "t": 1794286311998,
-      "usd": 70,
+      "t": 1794286929812,
+      "usd": 70.15,
       "sol": 0.8153
     },
     {
-      "t": 1794292608194,
-      "usd": 69.99,
+      "t": 1794293206492,
+      "usd": 69.98,
       "sol": 0.8153
     },
     {
-      "t": 1794299517615,
-      "usd": 69.7,
+      "t": 1794300109377,
+      "usd": 69.72,
       "sol": 0.8153
     },
     {
-      "t": 1794306412983,
-      "usd": 69.33,
+      "t": 1794307017264,
+      "usd": 68.95,
       "sol": 0.8153
     },
     {
-      "t": 1794313937745,
-      "usd": 68.92,
+      "t": 1794314522878,
+      "usd": 68.95,
       "sol": 0.8153
     },
     {
-      "t": 1794320829431,
-      "usd": 68.11,
+      "t": 1794321420819,
+      "usd": 68.74,
       "sol": 0.8153
     },
     {
-      "t": 1794328027892,
-      "usd": 66.86,
+      "t": 1794328627759,
+      "usd": 66.55,
       "sol": 0.8153
     },
     {
-      "t": 1794334327317,
-      "usd": 67.15,
+      "t": 1794334956036,
+      "usd": 67.22,
       "sol": 0.8153
     },
     {
-      "t": 1794340634721,
-      "usd": 67.48,
+      "t": 1794341234582,
+      "usd": 67.52,
       "sol": 0.8153
     },
     {
-      "t": 1794346930030,
+      "t": 1794347542271,
       "usd": 67.94,
       "sol": 0.8153
     },
     {
-      "t": 1794353228441,
-      "usd": 67.62,
+      "t": 1794353828626,
+      "usd": 67.72,
       "sol": 0.8153
     },
     {
-      "t": 1794359556061,
-      "usd": 67.56,
+      "t": 1794360143134,
+      "usd": 67.63,
       "sol": 0.8153
     },
     {
-      "t": 1794365825715,
-      "usd": 67.83,
+      "t": 1794366428889,
+      "usd": 67.98,
       "sol": 0.8153
     },
     {
-      "t": 1794372126116,
-      "usd": 67.74,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794378731148,
+      "t": 1794372728091,
       "usd": 67.66,
       "sol": 0.8153
     },
     {
-      "t": 1794385074216,
-      "usd": 67.83,
+      "t": 1794379343987,
+      "usd": 67.51,
       "sol": 0.8153
     },
     {
-      "t": 1794391347431,
-      "usd": 67.99,
+      "t": 1794385634076,
+      "usd": 67.76,
       "sol": 0.8153
     },
     {
-      "t": 1794397606865,
-      "usd": 68.33,
+      "t": 1794391930701,
+      "usd": 67.96,
       "sol": 0.8153
     },
     {
-      "t": 1794404228398,
-      "usd": 68.5,
+      "t": 1794398228896,
+      "usd": 68.39,
       "sol": 0.8153
     },
     {
-      "t": 1794410542189,
-      "usd": 68.32,
+      "t": 1794404844014,
+      "usd": 68.64,
       "sol": 0.8153
     },
     {
-      "t": 1794416810220,
-      "usd": 69.14,
+      "t": 1794411129312,
+      "usd": 68.41,
       "sol": 0.8153
     },
     {
-      "t": 1794423143505,
+      "t": 1794417436088,
+      "usd": 69.51,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794423714281,
+      "usd": 69.17,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794430346821,
       "usd": 69.24,
       "sol": 0.8153
     },
     {
-      "t": 1794429746043,
-      "usd": 69.12,
+      "t": 1794436644726,
+      "usd": 68.4,
       "sol": 0.8153
     },
     {
-      "t": 1794436044559,
-      "usd": 68.89,
+      "t": 1794442955760,
+      "usd": 68.15,
       "sol": 0.8153
     },
     {
-      "t": 1794442343916,
-      "usd": 67.84,
+      "t": 1794449272267,
+      "usd": 67.87,
       "sol": 0.8153
     },
     {
-      "t": 1794448649750,
-      "usd": 67.6,
+      "t": 1794456148679,
+      "usd": 67.86,
       "sol": 0.8153
     },
     {
-      "t": 1794455539100,
-      "usd": 67.79,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794462142646,
-      "usd": 67.5,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794468443599,
+      "t": 1794462745653,
       "usd": 67.52,
       "sol": 0.8153
     },
     {
-      "t": 1794475648020,
-      "usd": 67.52,
+      "t": 1794469048110,
+      "usd": 67.51,
       "sol": 0.8153
     },
     {
-      "t": 1794482254375,
-      "usd": 67.46,
+      "t": 1794476252651,
+      "usd": 67.56,
       "sol": 0.8153
     },
     {
-      "t": 1794488548719,
-      "usd": 66.86,
+      "t": 1794482845943,
+      "usd": 67.43,
       "sol": 0.8153
     },
     {
-      "t": 1794495168733,
-      "usd": 66.08,
+      "t": 1794489157218,
+      "usd": 66.4,
       "sol": 0.8153
     },
     {
-      "t": 1794501759126,
-      "usd": 66.12,
+      "t": 1794495745596,
+      "usd": 65.73,
       "sol": 0.8153
     },
     {
-      "t": 1794508048189,
-      "usd": 66.62,
+      "t": 1794502360283,
+      "usd": 66.38,
       "sol": 0.8153
     },
     {
-      "t": 1794514652954,
-      "usd": 66.34,
+      "t": 1794508648894,
+      "usd": 66.61,
       "sol": 0.8153
     },
     {
-      "t": 1794520951857,
-      "usd": 66.26,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794527556926,
-      "usd": 66.53,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794533848416,
+      "t": 1794515259210,
       "usd": 66.36,
       "sol": 0.8153
     },
     {
-      "t": 1794540143408,
-      "usd": 64.3,
+      "t": 1794521552340,
+      "usd": 66.33,
       "sol": 0.8153
     },
     {
-      "t": 1794546511627,
-      "usd": 63.78,
+      "t": 1794528153390,
+      "usd": 66.55,
       "sol": 0.8153
     },
     {
-      "t": 1794554949478,
-      "usd": 65.52,
+      "t": 1794534450770,
+      "usd": 66.2,
       "sol": 0.8153
     },
     {
-      "t": 1794563346857,
-      "usd": 65.21,
+      "t": 1794540750887,
+      "usd": 64.52,
       "sol": 0.8153
     },
     {
-      "t": 1794570192626,
-      "usd": 65.72,
+      "t": 1794547502970,
+      "usd": 64.17,
       "sol": 0.8153
     },
     {
-      "t": 1794577404820,
-      "usd": 66.9,
+      "t": 1794555513056,
+      "usd": 65.45,
       "sol": 0.8153
     },
     {
-      "t": 1794584304751,
-      "usd": 64.44,
+      "t": 1794563923456,
+      "usd": 65.17,
       "sol": 0.8153
     },
     {
-      "t": 1794591529786,
-      "usd": 65.39,
+      "t": 1794570888864,
+      "usd": 65.76,
       "sol": 0.8153
     },
     {
-      "t": 1794598691867,
-      "usd": 65.29,
+      "t": 1794577966015,
+      "usd": 66.54,
       "sol": 0.8153
     },
     {
-      "t": 1794605879911,
-      "usd": 64.59,
+      "t": 1794584905942,
+      "usd": 64.75,
       "sol": 0.8153
     },
     {
-      "t": 1794613387853,
-      "usd": 63.42,
+      "t": 1794592093003,
+      "usd": 65.41,
       "sol": 0.8153
     },
     {
-      "t": 1794620892680,
-      "usd": 62.98,
+      "t": 1794599307052,
+      "usd": 65.14,
       "sol": 0.8153
     },
     {
-      "t": 1794628389238,
-      "usd": 61.35,
+      "t": 1794606487175,
+      "usd": 64.18,
       "sol": 0.8153
     },
     {
-      "t": 1794636244156,
-      "usd": 61.83,
+      "t": 1794613983832,
+      "usd": 63.58,
       "sol": 0.8153
     },
     {
-      "t": 1794643088669,
-      "usd": 61.31,
+      "t": 1794621476509,
+      "usd": 62.69,
       "sol": 0.8153
     },
     {
-      "t": 1794650016301,
-      "usd": 61.91,
+      "t": 1794628994532,
+      "usd": 61.27,
       "sol": 0.8153
     },
     {
-      "t": 1794657633242,
-      "usd": 61.92,
+      "t": 1794636759891,
+      "usd": 61.77,
       "sol": 0.8153
     },
     {
-      "t": 1794665292676,
-      "usd": 61.13,
+      "t": 1794643688892,
+      "usd": 61.4,
       "sol": 0.8153
     },
     {
-      "t": 1794672794799,
-      "usd": 59.29,
+      "t": 1794650622764,
+      "usd": 61.86,
       "sol": 0.8153
     },
     {
-      "t": 1794680391348,
-      "usd": 59.03,
+      "t": 1794658937996,
+      "usd": 61.67,
       "sol": 0.8153
     },
     {
-      "t": 1794687181048,
-      "usd": 58.77,
+      "t": 1794666072962,
+      "usd": 61.16,
       "sol": 0.8153
     },
     {
-      "t": 1794694388428,
-      "usd": 55.98,
+      "t": 1794673741030,
+      "usd": 59.18,
       "sol": 0.8153
     },
     {
-      "t": 1794701274000,
-      "usd": 57.03,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794707889790,
-      "usd": 55.27,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794714778959,
-      "usd": 58.17,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794721392521,
-      "usd": 57.98,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794727989259,
-      "usd": 57.34,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794734914403,
-      "usd": 58.72,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794741586981,
-      "usd": 58.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794748755115,
-      "usd": 59.5,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794755290202,
-      "usd": 58,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794761890310,
-      "usd": 58.22,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794768786291,
-      "usd": 57.78,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794775681110,
-      "usd": 58.6,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794782265967,
-      "usd": 58.79,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794788914857,
-      "usd": 58.71,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794795627801,
-      "usd": 58.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794802402789,
-      "usd": 58.46,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794809287608,
-      "usd": 57.89,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794816817359,
-      "usd": 57.84,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794824392463,
-      "usd": 57.86,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794831188454,
-      "usd": 57.67,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794838389043,
-      "usd": 57.84,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794845578676,
-      "usd": 57.28,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794853175977,
-      "usd": 58.13,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794860012216,
-      "usd": 58.31,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794866882543,
-      "usd": 58.64,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794874389734,
-      "usd": 58.36,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794881293776,
-      "usd": 58.57,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794888489519,
+      "t": 1794681190827,
       "usd": 59.24,
       "sol": 0.8153
     },
     {
-      "t": 1794895413183,
-      "usd": 59.15,
+      "t": 1794688128357,
+      "usd": 58.6,
       "sol": 0.8153
     },
     {
-      "t": 1794902583407,
-      "usd": 59.3,
+      "t": 1794695310720,
+      "usd": 56.82,
       "sol": 0.8153
     },
     {
-      "t": 1794909467565,
-      "usd": 59.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794915749677,
-      "usd": 59.76,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794922347621,
-      "usd": 60.14,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794929234997,
-      "usd": 60.13,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794935935359,
-      "usd": 59.25,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794942163815,
-      "usd": 58.97,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794948454514,
-      "usd": 59.32,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794955064416,
-      "usd": 60.19,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794961656819,
-      "usd": 61.16,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794967959225,
-      "usd": 60.78,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794974555565,
-      "usd": 60.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794980849766,
-      "usd": 61.16,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794987160341,
-      "usd": 61.04,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794993467504,
-      "usd": 61.02,
-      "sol": 0.8153
-    },
-    {
-      "t": 1794999755837,
-      "usd": 60.76,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795006065384,
-      "usd": 60.39,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795012363135,
-      "usd": 61.03,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795019004673,
-      "usd": 59.14,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795025858516,
-      "usd": 59.99,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795032747378,
-      "usd": 59.53,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795039053361,
-      "usd": 59.4,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795045950458,
-      "usd": 60.15,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795052554642,
-      "usd": 59.85,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795058886692,
-      "usd": 59.87,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795065171482,
-      "usd": 60.71,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795071451151,
-      "usd": 61.17,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795077750820,
-      "usd": 60.57,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795084387616,
-      "usd": 60.67,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795091050062,
-      "usd": 60.81,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795097550324,
-      "usd": 61.26,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795103855440,
-      "usd": 60.07,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795110144858,
-      "usd": 60.28,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795116752271,
-      "usd": 60.14,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795123068252,
-      "usd": 59.06,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795129645961,
-      "usd": 59.52,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795135947278,
-      "usd": 59.39,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795142547751,
-      "usd": 58.77,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795148826529,
-      "usd": 58.97,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795155153182,
-      "usd": 59.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795161767328,
-      "usd": 59.16,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795168092818,
-      "usd": 58.76,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795174386618,
-      "usd": 58.63,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795181259941,
-      "usd": 57.66,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795187569102,
-      "usd": 57.04,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795194479808,
-      "usd": 56.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795201111453,
-      "usd": 56.2,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795207987243,
-      "usd": 54.92,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795214551563,
-      "usd": 56.41,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795220838691,
-      "usd": 56.09,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795227157617,
-      "usd": 55.99,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795233760897,
-      "usd": 53.94,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795240379208,
-      "usd": 53.32,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795246962654,
-      "usd": 55.33,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795253533558,
-      "usd": 55.27,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795260161466,
-      "usd": 55.48,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795266474379,
-      "usd": 56.67,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795272729455,
+      "t": 1794701946737,
       "usd": 57.5,
       "sol": 0.8153
     },
     {
-      "t": 1795279358378,
-      "usd": 57.34,
+      "t": 1794708475668,
+      "usd": 56.74,
       "sol": 0.8153
     },
     {
-      "t": 1795285670961,
-      "usd": 57.57,
+      "t": 1794715387977,
+      "usd": 57.96,
       "sol": 0.8153
     },
     {
-      "t": 1795291953357,
-      "usd": 57.3,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795298253554,
-      "usd": 57.32,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795304829559,
-      "usd": 57.28,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795311478755,
-      "usd": 57.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795318336287,
-      "usd": 56.52,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795325286208,
-      "usd": 56.07,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795332206552,
-      "usd": 56.27,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795338794751,
-      "usd": 56.72,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795345377890,
-      "usd": 57.53,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795351630947,
-      "usd": 57.22,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795358547077,
-      "usd": 57.12,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795364836701,
-      "usd": 57.36,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795371779858,
-      "usd": 57.26,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795378668897,
-      "usd": 56.98,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795385965483,
-      "usd": 57.17,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795392485735,
-      "usd": 57.48,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795399388462,
-      "usd": 57.33,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795406270720,
-      "usd": 58.15,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795412583251,
-      "usd": 58.52,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795419433275,
-      "usd": 58.66,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795426703795,
-      "usd": 59.06,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795433290724,
-      "usd": 59.11,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795439927866,
-      "usd": 59,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795446486630,
-      "usd": 62.23,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795452783029,
-      "usd": 60.58,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795459942860,
-      "usd": 59.7,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795466838220,
-      "usd": 59.35,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795473773856,
-      "usd": 58.69,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795480406910,
-      "usd": 58.61,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795486978948,
-      "usd": 57.99,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795493858045,
-      "usd": 58.41,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795500441675,
-      "usd": 58.32,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795507416736,
-      "usd": 58.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795514307685,
-      "usd": 57.62,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795521171825,
-      "usd": 57.67,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795528375192,
-      "usd": 56.99,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795535590768,
-      "usd": 56.37,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795541890240,
-      "usd": 56.79,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795548488654,
-      "usd": 56.44,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795554802403,
-      "usd": 56.37,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795561677769,
-      "usd": 56.97,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795568300034,
-      "usd": 56.65,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795574888249,
-      "usd": 56.02,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795581139596,
-      "usd": 56.13,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795587487259,
-      "usd": 55.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795596189887,
-      "usd": 55.52,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795603076105,
-      "usd": 55.21,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795610271756,
-      "usd": 55.18,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795616580265,
-      "usd": 54.6,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795622868661,
-      "usd": 55.08,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795630697815,
-      "usd": 57.03,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795636970746,
-      "usd": 57.39,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795643885515,
-      "usd": 57.56,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795650141071,
-      "usd": 57.38,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795657096001,
-      "usd": 57.69,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795663698326,
+      "t": 1794721992467,
       "usd": 57.92,
       "sol": 0.8153
     },
     {
-      "t": 1795670313322,
-      "usd": 57.98,
+      "t": 1794728590201,
+      "usd": 56.93,
       "sol": 0.8153
     },
     {
-      "t": 1795676546588,
-      "usd": 57.55,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795682852600,
-      "usd": 57.84,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795689475798,
-      "usd": 57.68,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795695785372,
-      "usd": 57.62,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795702388558,
-      "usd": 58.13,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795708691244,
-      "usd": 57.83,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795714956533,
-      "usd": 57.66,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795721895181,
-      "usd": 58.2,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795728203123,
-      "usd": 58.21,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795734779393,
-      "usd": 57.76,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795741086851,
-      "usd": 58,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795747335856,
-      "usd": 59.17,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795753639311,
-      "usd": 59.26,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795760613261,
-      "usd": 59.5,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795766865548,
-      "usd": 59.69,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795773159292,
-      "usd": 59.91,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795780359403,
-      "usd": 59.47,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795788159574,
-      "usd": 59.64,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795794754733,
-      "usd": 58.53,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795801658626,
-      "usd": 58.13,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795808251658,
-      "usd": 58.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795814855965,
-      "usd": 58.53,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795822360246,
-      "usd": 58.23,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795829855730,
-      "usd": 58.69,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795837357414,
-      "usd": 58.4,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795844575760,
-      "usd": 58.08,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795850892235,
-      "usd": 57.89,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795857175763,
-      "usd": 57.82,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795864064086,
-      "usd": 57.58,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795870667232,
-      "usd": 57.79,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795876969909,
-      "usd": 57.52,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795883270562,
-      "usd": 57.51,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795889569305,
-      "usd": 57.31,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795895865255,
-      "usd": 57.46,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795902777837,
-      "usd": 57.23,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795909061686,
-      "usd": 57.59,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795916830271,
-      "usd": 57.37,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795924063543,
-      "usd": 57.3,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795930964516,
-      "usd": 57.49,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795937568290,
-      "usd": 57.93,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795943874086,
-      "usd": 57.03,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795950189679,
-      "usd": 56.89,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795957099615,
-      "usd": 57.54,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795963984989,
+      "t": 1794735482705,
       "usd": 58.57,
       "sol": 0.8153
     },
     {
-      "t": 1795970890749,
-      "usd": 58.74,
+      "t": 1794742384883,
+      "usd": 59.14,
       "sol": 0.8153
     },
     {
-      "t": 1795977778769,
-      "usd": 59.04,
+      "t": 1794749287450,
+      "usd": 59.5,
       "sol": 0.8153
     },
     {
-      "t": 1795984078936,
-      "usd": 58.73,
+      "t": 1794756000200,
+      "usd": 58.13,
       "sol": 0.8153
     },
     {
-      "t": 1795990370958,
-      "usd": 57.38,
-      "sol": 0.8153
-    },
-    {
-      "t": 1795996661614,
-      "usd": 58.16,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796003255302,
+      "t": 1794762519701,
       "usd": 58.04,
       "sol": 0.8153
     },
     {
-      "t": 1796010157971,
-      "usd": 58.53,
+      "t": 1794769392752,
+      "usd": 58.06,
       "sol": 0.8153
     },
     {
-      "t": 1796017058374,
-      "usd": 58.51,
+      "t": 1794776278881,
+      "usd": 58.67,
       "sol": 0.8153
     },
     {
-      "t": 1796023665367,
-      "usd": 58.58,
+      "t": 1794782866599,
+      "usd": 58.98,
       "sol": 0.8153
     },
     {
-      "t": 1796030298089,
-      "usd": 58.19,
+      "t": 1794789486713,
+      "usd": 58.61,
       "sol": 0.8153
     },
     {
-      "t": 1796036869610,
-      "usd": 58.29,
+      "t": 1794796395063,
+      "usd": 58.92,
       "sol": 0.8153
     },
     {
-      "t": 1796043172253,
-      "usd": 58.35,
+      "t": 1794803345136,
+      "usd": 58.63,
       "sol": 0.8153
     },
     {
-      "t": 1796050669449,
+      "t": 1794810038260,
+      "usd": 57.87,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794818001369,
+      "usd": 57.76,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794825201704,
+      "usd": 58.06,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794832378010,
       "usd": 57.58,
       "sol": 0.8153
     },
     {
-      "t": 1796057564207,
-      "usd": 57.56,
+      "t": 1794839320338,
+      "usd": 58.17,
       "sol": 0.8153
     },
     {
-      "t": 1796064756187,
-      "usd": 57.54,
+      "t": 1794846522910,
+      "usd": 57.91,
       "sol": 0.8153
     },
     {
-      "t": 1796071056915,
-      "usd": 57.44,
+      "t": 1794853960918,
+      "usd": 57.99,
       "sol": 0.8153
     },
     {
-      "t": 1796077388041,
-      "usd": 58.59,
+      "t": 1794860906188,
+      "usd": 58.27,
       "sol": 0.8153
     },
     {
-      "t": 1796083661824,
-      "usd": 58.94,
+      "t": 1794868358962,
+      "usd": 58.56,
       "sol": 0.8153
     },
     {
-      "t": 1796089954388,
-      "usd": 58.72,
+      "t": 1794875307518,
+      "usd": 58.26,
       "sol": 0.8153
     },
     {
-      "t": 1796096259233,
-      "usd": 60.1,
+      "t": 1794882101450,
+      "usd": 58.41,
       "sol": 0.8153
     },
     {
-      "t": 1796103493941,
-      "usd": 59.71,
+      "t": 1794889253255,
+      "usd": 59.35,
       "sol": 0.8153
     },
     {
-      "t": 1796110354191,
-      "usd": 59.57,
+      "t": 1794896009250,
+      "usd": 59.13,
       "sol": 0.8153
     },
     {
-      "t": 1796116681073,
-      "usd": 59.71,
+      "t": 1794903188304,
+      "usd": 59.27,
       "sol": 0.8153
     },
     {
-      "t": 1796122970574,
-      "usd": 60.08,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796129274387,
-      "usd": 60.19,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796135905293,
-      "usd": 59.23,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796142808241,
-      "usd": 59.65,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796149407243,
-      "usd": 59.45,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796156277656,
-      "usd": 59.84,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796162891895,
-      "usd": 59.42,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796169484057,
-      "usd": 59.02,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796175760903,
-      "usd": 58.81,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796182058726,
-      "usd": 58.88,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796188359680,
-      "usd": 59.22,
-      "sol": 0.8153
-    },
-    {
-      "t": 1796194706992,
+      "t": 1794910047933,
       "usd": 58.99,
       "sol": 0.8153
     },
     {
-      "t": 1796200970983,
-      "usd": 59.52,
+      "t": 1794916347867,
+      "usd": 59.71,
       "sol": 0.8153
     },
     {
-      "t": 1796207257398,
-      "usd": 58.97,
+      "t": 1794922999341,
+      "usd": 59.82,
       "sol": 0.8153
     },
     {
-      "t": 1796213566431,
-      "usd": 134.92,
+      "t": 1794929856584,
+      "usd": 59.47,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794936481672,
+      "usd": 58.84,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794942726775,
+      "usd": 59.14,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794949029770,
+      "usd": 59.37,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794955669834,
+      "usd": 60.24,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794962264782,
+      "usd": 61.34,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794968593838,
+      "usd": 60.69,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794975147972,
+      "usd": 60.85,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794981450124,
+      "usd": 61.2,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794987745363,
+      "usd": 61.02,
+      "sol": 0.8153
+    },
+    {
+      "t": 1794994054784,
+      "usd": 60.93,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795000352655,
+      "usd": 60.53,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795006677299,
+      "usd": 60.49,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795012979016,
+      "usd": 59.99,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795019547403,
+      "usd": 59.26,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795026450279,
+      "usd": 60.07,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795033408669,
+      "usd": 59.33,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795039678638,
+      "usd": 59.35,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795046559831,
+      "usd": 59.76,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795053196670,
+      "usd": 59.81,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795059461348,
+      "usd": 60.01,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795065783904,
+      "usd": 60.68,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795072093381,
+      "usd": 61.22,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795078401697,
+      "usd": 60.64,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795084957763,
+      "usd": 60.74,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795091560746,
+      "usd": 60.56,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795098198781,
+      "usd": 61.14,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795104431209,
+      "usd": 59.87,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795110743959,
+      "usd": 60.2,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795117352297,
+      "usd": 60.01,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795123652218,
+      "usd": 59.19,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795130290455,
+      "usd": 59.65,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795136559662,
+      "usd": 59.48,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795143147595,
+      "usd": 58.83,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795149448777,
+      "usd": 58.57,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795155803552,
+      "usd": 59.22,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795162387097,
+      "usd": 59.11,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795168677055,
+      "usd": 58.7,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795174962542,
+      "usd": 58.64,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795181855478,
+      "usd": 57.57,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795188222981,
+      "usd": 55.86,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795195166652,
+      "usd": 56.22,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795201680669,
+      "usd": 55.97,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795208592783,
+      "usd": 55.04,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795215169907,
+      "usd": 56.23,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795221454879,
+      "usd": 56.19,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795227814602,
+      "usd": 55.97,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795234354878,
+      "usd": 53.62,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795240959580,
+      "usd": 53.22,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795247555413,
+      "usd": 55.03,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795254428310,
+      "usd": 55.42,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795260735330,
+      "usd": 55.94,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795267047920,
+      "usd": 56.56,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795273346222,
+      "usd": 57.52,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795279952821,
+      "usd": 57.54,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795286264447,
+      "usd": 57.61,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795292621640,
+      "usd": 57.44,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795298884884,
+      "usd": 57.05,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795305451071,
+      "usd": 57.21,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795312034023,
+      "usd": 57.19,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795318972524,
+      "usd": 56.4,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795325862965,
+      "usd": 55.96,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795332771789,
+      "usd": 56.41,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795339368802,
+      "usd": 57.02,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795345971642,
+      "usd": 57.63,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795352536794,
+      "usd": 57.14,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795359196753,
+      "usd": 57.2,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795365471828,
+      "usd": 57.44,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795372387533,
+      "usd": 57.24,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795379254582,
+      "usd": 56.91,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795386771056,
+      "usd": 57.03,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795393172356,
+      "usd": 57.49,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795400341658,
+      "usd": 57.33,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795406918308,
+      "usd": 58.04,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795413485680,
+      "usd": 58.57,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795420091588,
+      "usd": 58.64,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795427262383,
+      "usd": 58.85,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795433833740,
+      "usd": 59.16,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795440497951,
+      "usd": 59.16,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795447116925,
+      "usd": 61.8,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795453346602,
+      "usd": 60.6,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795460585762,
+      "usd": 59.88,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795467471831,
+      "usd": 59.29,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795474388038,
+      "usd": 58.48,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795481288033,
+      "usd": 58.7,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795487591581,
+      "usd": 58.01,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795494498611,
+      "usd": 58.46,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795501408413,
+      "usd": 58.24,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795507940886,
+      "usd": 58.11,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795514891341,
+      "usd": 57.66,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795521803814,
+      "usd": 57.64,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795528995935,
+      "usd": 57.2,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795536243846,
+      "usd": 56.13,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795542440560,
+      "usd": 56.59,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795549051891,
+      "usd": 56.25,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795555678520,
+      "usd": 56.57,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795562329162,
+      "usd": 56.97,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795568892574,
+      "usd": 56.54,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795575505247,
+      "usd": 55.95,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795581798661,
+      "usd": 56.02,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795588125943,
+      "usd": 55.78,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795596790421,
+      "usd": 55.35,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795603712682,
+      "usd": 55.13,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795610890382,
+      "usd": 55.19,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795617172688,
+      "usd": 54.33,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795623563618,
+      "usd": 55.17,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795631284008,
+      "usd": 56.62,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795637555328,
+      "usd": 57.33,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795644470039,
+      "usd": 57.5,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795650777155,
+      "usd": 57.39,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795657692235,
+      "usd": 57.69,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795664617084,
+      "usd": 57.82,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795670893691,
+      "usd": 58.09,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795677181603,
+      "usd": 57.68,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795683468216,
+      "usd": 57.89,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795690046625,
+      "usd": 57.46,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795696404586,
+      "usd": 57.61,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795703012321,
+      "usd": 58.09,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795709289675,
+      "usd": 57.81,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795715575421,
+      "usd": 57.89,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795722477645,
+      "usd": 58.12,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795728758129,
+      "usd": 58.39,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795735379121,
+      "usd": 57.79,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795741634434,
+      "usd": 58.1,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795747979324,
+      "usd": 58.92,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795754263100,
+      "usd": 59.36,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795761159719,
+      "usd": 59.44,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795767492196,
+      "usd": 59.82,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795773771278,
+      "usd": 59.85,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795780969749,
+      "usd": 59.56,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795789087147,
+      "usd": 59.54,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795795360868,
+      "usd": 58.72,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795802254061,
+      "usd": 58.45,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795808830902,
+      "usd": 58.85,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795815457594,
+      "usd": 58.66,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795822953701,
+      "usd": 58.23,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795830754740,
+      "usd": 58.86,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795837963580,
+      "usd": 58.43,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795845171752,
+      "usd": 58.07,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795851432150,
+      "usd": 58.03,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795858087293,
+      "usd": 57.87,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795864676794,
+      "usd": 57.68,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795871267803,
+      "usd": 57.68,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795877578540,
+      "usd": 57.49,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795883871519,
+      "usd": 57.34,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795890185470,
+      "usd": 57.39,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795896470069,
+      "usd": 57.41,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795903385216,
+      "usd": 57.32,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795909664150,
+      "usd": 57.48,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795917767174,
+      "usd": 57.45,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795924661855,
+      "usd": 57.31,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795931564009,
+      "usd": 57.76,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795938165998,
+      "usd": 57.82,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795944459528,
+      "usd": 56.87,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795950788502,
+      "usd": 56.73,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795957699530,
+      "usd": 57.49,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795964593191,
+      "usd": 58.56,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795971484864,
+      "usd": 58.76,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795978368346,
+      "usd": 59.07,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795984672285,
+      "usd": 58.6,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795990997618,
+      "usd": 57.4,
+      "sol": 0.8153
+    },
+    {
+      "t": 1795997260401,
+      "usd": 58.11,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796003827177,
+      "usd": 58.16,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796010757586,
+      "usd": 58.69,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796017657777,
+      "usd": 58.51,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796024261545,
+      "usd": 58.34,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796030870106,
+      "usd": 58.16,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796037451972,
+      "usd": 58.3,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796044070900,
+      "usd": 58.07,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796051567333,
+      "usd": 57.62,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796058461864,
+      "usd": 57.77,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796065367152,
+      "usd": 57.32,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796071658277,
+      "usd": 57.73,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796077954634,
+      "usd": 58.31,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796084268967,
+      "usd": 58.89,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796090566245,
+      "usd": 58.78,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796096867826,
+      "usd": 60.18,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796104090422,
+      "usd": 59.83,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796110960818,
+      "usd": 59.6,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796117255810,
+      "usd": 59.75,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796123565498,
+      "usd": 60.07,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796129866850,
+      "usd": 60.24,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796136495679,
+      "usd": 59.88,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796143414791,
+      "usd": 59.83,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796149962190,
+      "usd": 59.66,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796156888591,
+      "usd": 59.93,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796163580443,
+      "usd": 59.56,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796170058179,
+      "usd": 59.04,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796176362772,
+      "usd": 58.8,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796182659248,
+      "usd": 58.68,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796189005006,
+      "usd": 59.13,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796195269172,
+      "usd": 58.94,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796201579048,
+      "usd": 59.37,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796207858027,
+      "usd": 58.84,
+      "sol": 0.8153
+    },
+    {
+      "t": 1796214199412,
+      "usd": 135.17,
       "sol": 1.8615
     },
     {
-      "t": 1796219873121,
-      "usd": 134.77,
+      "t": 1796220461253,
+      "usd": 134.32,
       "sol": 1.8615
     },
     {
-      "t": 1796226461569,
-      "usd": 133.76,
+      "t": 1796227065302,
+      "usd": 134.08,
       "sol": 1.8615
     },
     {
-      "t": 1796232756443,
-      "usd": 76.67,
+      "t": 1796233354965,
+      "usd": 76.54,
       "sol": 1.0614
     },
     {
-      "t": 1796239397806,
-      "usd": 76.91,
+      "t": 1796239957898,
+      "usd": 76.97,
       "sol": 1.0614
     },
     {
-      "t": 1796245654640,
-      "usd": 76.63,
+      "t": 1796246265356,
+      "usd": 76.65,
       "sol": 1.0614
     },
     {
-      "t": 1796251954887,
-      "usd": 75.67,
+      "t": 1796252558235,
+      "usd": 75.49,
       "sol": 1.0614
     },
     {
-      "t": 1796258253232,
-      "usd": 75.08,
+      "t": 1796258853614,
+      "usd": 75.21,
       "sol": 1.0614
     },
     {
-      "t": 1796264593440,
-      "usd": 75.42,
+      "t": 1796265155820,
+      "usd": 75.26,
       "sol": 1.0614
     },
     {
-      "t": 1796270854365,
-      "usd": 75.56,
+      "t": 1796271473270,
+      "usd": 75.49,
       "sol": 1.0614
     },
     {
-      "t": 1796277761950,
-      "usd": 71.98,
+      "t": 1796278359760,
+      "usd": 71.43,
       "sol": 1.0614
     },
     {
-      "t": 1796284059081,
+      "t": 1796284660531,
       "usd": 71.03,
       "sol": 1.0614
     },
     {
-      "t": 1796290358121,
-      "usd": 70.33,
+      "t": 1796290954939,
+      "usd": 69.83,
       "sol": 1.0614
     },
     {
-      "t": 1796296676145,
-      "usd": 68.27,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796302971386,
-      "usd": 67.44,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796310213715,
-      "usd": 69.78,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796317390160,
-      "usd": 72.69,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796324288104,
-      "usd": 71.11,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796330555009,
-      "usd": 71.65,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796336857317,
-      "usd": 74.59,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796343159264,
-      "usd": 73.04,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796351006190,
-      "usd": 72.65,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796358211075,
-      "usd": 71.7,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796365088097,
-      "usd": 71.33,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796371360879,
-      "usd": 70.65,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796377931671,
-      "usd": 70.68,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796384865960,
-      "usd": 71.13,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796391733498,
-      "usd": 70.56,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796398401817,
-      "usd": 67.9,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796405324334,
+      "t": 1796297262129,
       "usd": 68.41,
       "sol": 1.0614
     },
     {
-      "t": 1796412014551,
-      "usd": 66.91,
+      "t": 1796303595139,
+      "usd": 67.92,
       "sol": 1.0614
     },
     {
-      "t": 1796419665305,
-      "usd": 64.98,
+      "t": 1796310800210,
+      "usd": 70.31,
       "sol": 1.0614
     },
     {
-      "t": 1796426598287,
-      "usd": 60.48,
+      "t": 1796317989910,
+      "usd": 72.37,
       "sol": 1.0614
     },
     {
-      "t": 1796432869233,
-      "usd": 59.49,
+      "t": 1796324834200,
+      "usd": 71.62,
       "sol": 1.0614
     },
     {
-      "t": 1796439135065,
-      "usd": 58.98,
+      "t": 1796331154675,
+      "usd": 72.24,
       "sol": 1.0614
     },
     {
-      "t": 1796445438242,
-      "usd": 60.61,
+      "t": 1796337454870,
+      "usd": 74.77,
       "sol": 1.0614
     },
     {
-      "t": 1796452397458,
-      "usd": 61,
+      "t": 1796343787045,
+      "usd": 73.3,
       "sol": 1.0614
     },
     {
-      "t": 1796459003673,
-      "usd": 61.13,
+      "t": 1796351570122,
+      "usd": 72.51,
       "sol": 1.0614
     },
     {
-      "t": 1796465886043,
-      "usd": 60.61,
+      "t": 1796359360952,
+      "usd": 71.74,
       "sol": 1.0614
     },
     {
-      "t": 1796472170125,
-      "usd": 59.65,
+      "t": 1796365631749,
+      "usd": 71.04,
       "sol": 1.0614
     },
     {
-      "t": 1796478476071,
-      "usd": 58.14,
+      "t": 1796371931268,
+      "usd": 70.87,
       "sol": 1.0614
     },
     {
-      "t": 1796484732616,
-      "usd": 58.43,
+      "t": 1796378533308,
+      "usd": 70.62,
       "sol": 1.0614
     },
     {
-      "t": 1796491083687,
-      "usd": 58.74,
+      "t": 1796385467107,
+      "usd": 70.47,
       "sol": 1.0614
     },
     {
-      "t": 1796497667630,
-      "usd": 59.2,
+      "t": 1796392376876,
+      "usd": 70.38,
       "sol": 1.0614
     },
     {
-      "t": 1796503967548,
-      "usd": 59.71,
+      "t": 1796399000078,
+      "usd": 68.26,
       "sol": 1.0614
     },
     {
-      "t": 1796510260146,
-      "usd": 60.13,
+      "t": 1796405907661,
+      "usd": 67.96,
       "sol": 1.0614
     },
     {
-      "t": 1796516595357,
-      "usd": 60.4,
+      "t": 1796413062450,
+      "usd": 66.36,
       "sol": 1.0614
     },
     {
-      "t": 1796522871412,
-      "usd": 62.64,
+      "t": 1796420568372,
+      "usd": 65.09,
       "sol": 1.0614
     },
     {
-      "t": 1796529168144,
-      "usd": 62.67,
+      "t": 1796427166881,
+      "usd": 60.88,
       "sol": 1.0614
     },
     {
-      "t": 1796535468846,
-      "usd": 62.23,
+      "t": 1796433472702,
+      "usd": 59.81,
       "sol": 1.0614
     },
     {
-      "t": 1796542065841,
-      "usd": 62.16,
+      "t": 1796439773386,
+      "usd": 59.57,
       "sol": 1.0614
     },
     {
-      "t": 1796548365292,
-      "usd": 62.69,
+      "t": 1796446090303,
+      "usd": 60.34,
       "sol": 1.0614
     },
     {
-      "t": 1796554666373,
-      "usd": 63.56,
+      "t": 1796453005563,
+      "usd": 60.93,
       "sol": 1.0614
     },
     {
-      "t": 1796560963979,
-      "usd": 65.64,
+      "t": 1796459572269,
+      "usd": 60.97,
       "sol": 1.0614
     },
     {
-      "t": 1796567262221,
+      "t": 1796466467310,
+      "usd": 60.47,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796472765457,
+      "usd": 59.18,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796479066988,
+      "usd": 58.63,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796485382179,
+      "usd": 58.08,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796491969236,
+      "usd": 60,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796498278019,
+      "usd": 59.43,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796504567513,
+      "usd": 60.03,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796510869325,
+      "usd": 59.96,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796517168334,
+      "usd": 60.78,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796523493947,
+      "usd": 62.31,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796529770082,
+      "usd": 62.93,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796536071887,
+      "usd": 62.26,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796542665771,
+      "usd": 62.42,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796549003567,
+      "usd": 62.48,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796555272439,
+      "usd": 63.78,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796561569451,
+      "usd": 65.29,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796567864090,
+      "usd": 64.82,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796574199202,
+      "usd": 66.32,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796580462333,
+      "usd": 65.81,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796588591998,
+      "usd": 65.73,
+      "sol": 1.0614
+    },
+    {
+      "t": 1796596955078,
       "usd": 64.32,
       "sol": 1.0614
     },
     {
-      "t": 1796573569731,
-      "usd": 65.96,
+      "t": 1796603866479,
+      "usd": 64.9,
       "sol": 1.0614
     },
     {
-      "t": 1796579861480,
-      "usd": 65.51,
+      "t": 1796610458291,
+      "usd": 65.4,
       "sol": 1.0614
     },
     {
-      "t": 1796587956877,
-      "usd": 65.87,
+      "t": 1796616759187,
+      "usd": 64.97,
       "sol": 1.0614
     },
     {
-      "t": 1796595788163,
-      "usd": 65.05,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796603257376,
-      "usd": 64.95,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796609954507,
-      "usd": 65.35,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796616163819,
+      "t": 1796623069260,
       "usd": 65.18,
       "sol": 1.0614
     },
     {
-      "t": 1796622436652,
-      "usd": 65.16,
+      "t": 1796629366387,
+      "usd": 65.32,
       "sol": 1.0614
     },
     {
-      "t": 1796628762334,
-      "usd": 65.76,
-      "sol": 1.0614
-    },
-    {
-      "t": 1796636561878,
+      "t": 1796637168910,
       "usd": 0.39,
       "sol": 0.0062
     },
     {
-      "t": 1796644360960,
+      "t": 1796644959178,
       "usd": 0.39,
       "sol": 0.0062
     },
     {
-      "t": 1796651261677,
+      "t": 1796651867206,
       "usd": 0.38,
       "sol": 0.0062
     },
     {
-      "t": 1796657578255,
+      "t": 1796658161056,
+      "usd": 0.39,
+      "sol": 0.0062
+    },
+    {
+      "t": 1796664468159,
       "usd": 0.38,
       "sol": 0.0062
     },
     {
-      "t": 1796663885948,
-      "usd": 0.38,
-      "sol": 0.0062
-    },
-    {
-      "t": 1796670464196,
+      "t": 1796671067314,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796676754671,
+      "t": 1796677322170,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796683055132,
+      "t": 1796683655685,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796689389400,
+      "t": 1796689965753,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796696859874,
+      "t": 1796697459444,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796703498306,
+      "t": 1796704068210,
       "usd": 0.37,
       "sol": 0.0062
     },
     {
-      "t": 1796709759530,
-      "usd": 0.37,
-      "sol": 0.0062
-    },
-    {
-      "t": 1796716963020,
+      "t": 1796710358293,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796723859746,
+      "t": 1796717559550,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796730156135,
+      "t": 1796724460039,
+      "usd": 0.28,
+      "sol": 0.0047
+    },
+    {
+      "t": 1796730756767,
+      "usd": 0.28,
+      "sol": 0.0047
+    },
+    {
+      "t": 1796738565303,
+      "usd": 0.28,
+      "sol": 0.0047
+    },
+    {
+      "t": 1796745768393,
+      "usd": 0.28,
+      "sol": 0.0047
+    },
+    {
+      "t": 1796753301518,
       "usd": 0.29,
       "sol": 0.0047
     },
     {
-      "t": 1796737960738,
+      "t": 1796761218787,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796745161803,
+      "t": 1796767965612,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796752402432,
+      "t": 1796774571937,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796760062460,
+      "t": 1796780864693,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796767333493,
+      "t": 1796788480874,
       "usd": 0.28,
       "sol": 0.0047
     },
     {
-      "t": 1796773975337,
-      "usd": 0.28,
-      "sol": 0.0047
-    },
-    {
-      "t": 1796780263107,
-      "usd": 0.28,
-      "sol": 0.0047
-    },
-    {
-      "t": 1796787289517,
-      "usd": 0.28,
-      "sol": 0.0047
-    },
-    {
-      "t": 1796798083849,
+      "t": 1796798660483,
       "usd": 0.28,
       "sol": 0.0047
     }
-  ]
+  ],
+  "headline": {
+    "label": "Aset GMSOL",
+    "usd": 915.29,
+    "pnlUsd": -46.57,
+    "pnlPct": -4.842,
+    "capitalUsd": 961.86,
+    "source": "engine.equityUsd",
+    "pnlNote": "Headline = equity mesin; PnL = equity - modal kunci, hanya sejak lock. Isi wallet (wallet.totalAssetsUsd, termasuk cadangan 0,3 SOL) dan riwayat sebelum deploy hanya info, tidak masuk PnL."
+  }
 }
