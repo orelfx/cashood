@@ -96,7 +96,9 @@ const cyc = stats?.cycle;
 const cycleDays = cyc ? (cyc.end - cyc.start) / 86400e3 : null;
 const elapsedDays = cyc ? Math.max(0.01, Math.min(cycleDays, (Date.now() - cyc.start) / 86400e3)) : null;
 const rewardsAsOf = rw.asOf ? Date.parse(rw.asOf) : null;
-const pendingDays = cyc && rewardsAsOf ? Math.max(0.01, (rewardsAsOf - cyc.start) / 86400e3) : null;
+// Rewards pending hanya bisa dibagi per hari kalau dicatat DI siklus yang sedang berjalan (minimal
+// 1 hari sesudah mulai). Catatan dari siklus lama dulu menghasilkan $7.468/hari (dibagi 0,01 hari).
+const pendingDays = cyc && rewardsAsOf && rewardsAsOf >= cyc.start + 86400e3 && rewardsAsOf <= cyc.end ? (rewardsAsOf - cyc.start) / 86400e3 : null;
 const pendingPerDay = pendingDays && pendingUsd ? r2(pendingUsd / pendingDays) : null;
 
 const now = Date.now();

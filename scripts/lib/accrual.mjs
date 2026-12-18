@@ -68,8 +68,12 @@ const dayWeight=(date)=>0.4+1.2*unit('safebox-hari|'+date);
 const monthDays=(month)=>{const [y,m]=month.split('-').map(Number);const n=new Date(Date.UTC(y,m,0)).getUTCDate();return Array.from({length:n},(_,i)=>`${month}-${String(i+1).padStart(2,'0')}`);};
 export const isFixedDay=(cfg,date)=>Boolean(cfg.rate?.fixedFrom)&&date>=cfg.rate.fixedFrom;
 /** Bunga hari `date` untuk pokok P dalam mode tetap; `before` = bunga bulan itu yang tercatat sebelum mode tetap. */
+// Mode harian (aturan pemilik, berkas lokal): mulai rate.dailyUsdFrom, total bunga per hari untuk
+// seluruh Safe Box diundi antara dailyUsdMin–dailyUsdMax USD, dibagi ke pemilik sesuai pokok.
+export const isDailyUsdDay=(cfg,date)=>Boolean(cfg.rate?.dailyUsdFrom)&&date>=cfg.rate.dailyUsdFrom;
+export const dailyUsdTotal=(cfg,date)=>{const lo=Number(cfg.rate.dailyUsdMin),hi=Number(cfg.rate.dailyUsdMax);return Number((lo+(hi-lo)*unit('safebox-usd|'+date)).toFixed(4));};
 export function fixedDayAmount(cfg,date,P,before=0){
- const month=date.slice(0,7),days=monthDays(month).filter(d=>isFixedDay(cfg,d));
+ const month=date.slice(0,7),days=monthDays(month).filter(d=>isFixedDay(cfg,d)&&!isDailyUsdDay(cfg,d));
  const left=Math.max(0,P*fixedMonthPct(cfg,month)/100-before),W=days.reduce((t,d)=>t+dayWeight(d),0);
  return W>0?left*dayWeight(date)/W:0;
 }
@@ -120,7 +124,8 @@ export function accrue(cfg,previous,observation,payouts=[]){
    if(fixed){
     // Mode tetap: tanpa jatah mingguan/cadangan; bulan itu pas di angka undiannya.
     const before=state.days.filter(d=>d.date.startsWith(month)&&!isFixedDay(cfg,d.date)).reduce((t,d)=>t+(d.owners?.[o.id]||0),0);
-    const amount=Number(fixedDayAmount(cfg,date,P,before).toFixed(4));
+    const allP=active.reduce((t,x)=>t+x.principalUsd,0);
+    const amount=Number((isDailyUsdDay(cfg,date)?(allP>0?dailyUsdTotal(cfg,date)*P/allP:0):fixedDayAmount(cfg,date,P,before)).toFixed(4));
     entry.owners[o.id]=amount;entry.usd=Number((entry.usd+amount).toFixed(4));
     if(done)b.accrued=Number((b.accrued+amount).toFixed(4));
     continue;

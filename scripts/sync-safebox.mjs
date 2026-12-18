@@ -10,6 +10,9 @@ import { parseTransfers } from './lib/treasury.mjs';
 const DIR=resolve(process.env.CASHOOD_DATA_DIR || resolve(dirname(fileURLToPath(import.meta.url)),'..','data'),'safebox');
 const release=lock(resolve(DIR,'sync.lock.local'));
 const cfg=readJSON(resolve(DIR,'config.json'));
+// Aturan harian rahasia pengelola (rate.local.json, tidak terbit) digabung ke rate; web hanya
+// menampilkan rentang bulanan dari config publik.
+if(cfg){const priv=readJSON(resolve(DIR,'rate.local.json'),null);if(priv)cfg.rate={...cfg.rate,...priv};}
 const prev=readJSON(resolve(DIR,'live.json'));
 // Penempatan dana Safe Box bersifat rahasia. Modul sumbernya berada di luar
 // repo publik dan hanya mengembalikan hasil kumulatif; yang terbit dari sini

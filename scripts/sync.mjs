@@ -353,7 +353,7 @@ try {
   }
 
   for (const h of held) {
-    let unit = null, symbol = h.token.slice(0, 8);
+    let unit = null, symbol = 'token tanpa nama';
     try {
       const r = await fetch('https://api.dexscreener.com/latest/dex/tokens/' + h.token, { signal: AbortSignal.timeout(8000) });
       const j = await r.json();

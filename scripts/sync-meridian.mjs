@@ -88,6 +88,8 @@ const unpricedTokens = extraTokens.filter(t => Core.number(t.balance,'Saldo toke
 // Pada 2026-09-26 enam token masuk golongan kedua: tidak ada harga di Jupiter,
 // tidak ada satu pun pair di DexScreener.
 const deadTokens = [];
+// Bot memberi potongan alamat mint sebagai simbol token tak dikenal; alamat (atau potongannya) tidak terbit.
+const tokenName = (t) => { const sym = String(t.symbol || ''); return !sym || String(t.mint || '').startsWith(sym) ? 'token tanpa nama' : sym; };
 if (unpricedTokens.length) {
   const tanya = async (url) => {
     const res = await fetch(url, { headers: { 'user-agent': 'cashood' }, signal: AbortSignal.timeout(15000) });
@@ -153,7 +155,7 @@ if (unpricedTokens.length) {
       // Tidak ada harga Jupiter dan tidak ada rute jual: tidak bisa diuangkan.
       t.usd = 0;
       t.noMarket = true;
-      deadTokens.push({ mint: String(t.mint).slice(0, 8), amount: Number(t.balance) });
+      deadTokens.push({ symbol: tokenName(t), amount: Number(t.balance) });   // tanpa potongan alamat mint (tidak terbit)
     }
   }
   try { atomicJSON(quoteCacheFile, quoteCache); } catch (e) { console.warn(`[meridian] cache quote tidak tersimpan: ${e.message}`); }
@@ -168,7 +170,7 @@ const holdings = [
   { symbol: 'SOL', amount: num(balance.sol), price: solPrice, usd: num(balance.sol_usd) },
   { symbol: 'USDC', amount: num(balance.usdc), price: 1, usd: num(balance.usdc) },
   ...extraTokens.filter(t=>t.balance>0).map((t) => ({
-    symbol: t.mint === wrappedSolMint ? 'wSOL' : t.symbol || String(t.mint || '').slice(0, 8),
+    symbol: t.mint === wrappedSolMint ? 'wSOL' : tokenName(t),
     amount: num(t.balance), price: null, usd: num(t.usd),
   })),
 ].filter((h) => h.usd > 0);
