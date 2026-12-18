@@ -3153,6 +3153,8 @@ async function solbotBrief() {
   const f = state.solbot;
   return {
     late: solbotLate(d),
+    // Dinonaktifkan pemilik: angka terakhirnya final, tidak dihitung sebagai data yang "terlambat".
+    frozen: d.status === 'stopped',
     id: 'solbot', label: f.label, chain: f.chain || 'Solana', accent: f.accent, totalUsd: d.equityUsd,
     depositedUsd: Number(d.basisUsd ?? d.startCapitalUsd) || 0, pnlUsd: d.changeUsd ?? null, updatedAt: d.asOf, risk: f.risk, paper: false,
     flows: (d.flows || []).map((x) => ({ at: x.t, usd: x.type === 'withdraw' ? -Math.abs(x.usd) : Math.abs(x.usd) })),
